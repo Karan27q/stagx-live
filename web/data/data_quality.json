@@ -1,0 +1,32 @@
+{
+  "last_refreshed": "2026-12-10T05:54:25.458521+00:00",
+  "enrichment_engine": "rules",
+  "total_executives": 19,
+  "linkedin_coverage": 17,
+  "issues": [
+    {
+      "entity_type": "executive",
+      "entity_name": "David Galloreese",
+      "field": "linkedin_url",
+      "issue": "Not publicly listed on official leadership page (not guessed)",
+      "severity": "info",
+      "source_url": "https://www.datadoghq.com/about/leadership/"
+    },
+    {
+      "entity_type": "executive",
+      "entity_name": "Dominic Phillips",
+      "field": "linkedin_url",
+      "issue": "Not publicly listed on official leadership page (not guessed)",
+      "severity": "info",
+      "source_url": "https://www.datadoghq.com/about/leadership/"
+    },
+    {
+      "entity_type": "executive",
+      "entity_name": "Julie Richardson",
+      "field": "education",
+      "issue": "Education not stated in official biography",
+      "severity": "info",
+      "source_url": "https://www.datadoghq.com/about/leadership/"
+    }
+  ]
+}

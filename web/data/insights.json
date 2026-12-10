@@ -1,0 +1,71 @@
+[
+  {
+    "id": "ins-leadership-dual",
+    "title": "Founder-Led Executive & Board Continuity",
+    "takeaway": "Datadog retains 2 co-founders (Olivier Pomel as CEO and Alexis L\u00ea-Qu\u00f4c as CTO) serving across both the 10-member executive team and the 11-seat Board of Directors (19 unique leaders total).",
+    "category": "Leadership",
+    "grounded_sources": 2,
+    "sources": [
+      "Official Leadership Page",
+      "Wikipedia"
+    ],
+    "engine": "rules"
+  },
+  {
+    "id": "ins-pedigree",
+    "title": "Enterprise SaaS & Cloud Pedigree",
+    "takeaway": "Grounded bio extraction across 19 leaders highlights recurring prior experience at IBM (2), IBM Research (2), McKinsey (2), Salesforce (2), blending cloud infrastructure, security, and enterprise GTM expertise.",
+    "category": "Talent Pedigree",
+    "grounded_sources": 1,
+    "sources": [
+      "Official Leadership Page"
+    ],
+    "engine": "rules"
+  },
+  {
+    "id": "ins-acquisitions",
+    "title": "M&A Expansion Into AI & Observability",
+    "takeaway": "Wikipedia tracks 19 strategic acquisitions spanning logs, security, CI/CD, data observability, and AI operations \u2014 most recently Adaptive ML (June 2026).",
+    "category": "Strategy & M&A",
+    "grounded_sources": 1,
+    "sources": [
+      "Wikipedia"
+    ],
+    "engine": "rules"
+  },
+  {
+    "id": "ins-global-footprint",
+    "title": "Global Engineering & GTM Footprint",
+    "takeaway": "Datadog operates 35 verified global offices across 4 regions (Asia/Pacific, Europe/Middle East, Latin America, North America), anchored by its New York Global HQ and Paris European HQ.",
+    "category": "Global Footprint",
+    "grounded_sources": 2,
+    "sources": [
+      "Official Contact Page",
+      "Wikipedia"
+    ],
+    "engine": "rules"
+  },
+  {
+    "id": "ins-sec-cadence",
+    "title": "Active SEC Reporting Cadence",
+    "takeaway": "SEC EDGAR (CIK 0001561550) logs 40 recent 10-K/10-Q/8-K/DEF 14A filings, including Form 10-Q filed 2026-11-04 and Form 10-K filed 2026-02-18.",
+    "category": "Regulatory",
+    "grounded_sources": 1,
+    "sources": [
+      "SEC EDGAR Submissions API"
+    ],
+    "engine": "rules"
+  },
+  {
+    "id": "ins-provenance",
+    "title": "LinkedIn & Provenance Completeness",
+    "takeaway": "17 of 19 leaders (89%) expose official LinkedIn URLs on Datadog's site; 2 unlinked profiles are explicitly flagged in the 3-item data quality audit rather than guessed.",
+    "category": "Data Governance",
+    "grounded_sources": 2,
+    "sources": [
+      "Official Leadership Page",
+      "Pipeline Audit"
+    ],
+    "engine": "rules"
+  }
+]

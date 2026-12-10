@@ -1,0 +1,2464 @@
+{
+  "company": {
+    "name": "Datadog, Inc.",
+    "ticker": "DDOG",
+    "exchange": "NASDAQ",
+    "sec_cik": "0001561550",
+    "sic": "7372",
+    "sic_description": "Services-Prepackaged Software",
+    "state_of_incorporation": "NV",
+    "founded_year": 2010,
+    "hq_city": "New York City",
+    "website": "https://www.datadoghq.com/",
+    "description": "Datadog, Inc. is an American company that provides an observability service for cloud-scale applications, providing monitoring of servers, databases, tools, and services, through a SaaS-based data analytics platform. Founded and headquartered in New York City, the company is a publicly traded entity on the Nasdaq stock exchange.",
+    "wikidata_id": "Q16248637",
+    "kpis": [
+      {
+        "key": "revenue",
+        "label": "Annual Revenue",
+        "value": "$3.43B",
+        "subtext": "FY Annualized",
+        "source": "SEC EDGAR XBRL (10-K)",
+        "as_of": "2025-12-31"
+      },
+      {
+        "key": "net_income",
+        "label": "Net Income",
+        "value": "$107.7M",
+        "subtext": "GAAP Net Income",
+        "source": "SEC EDGAR XBRL (10-K)",
+        "as_of": "2025-12-31"
+      },
+      {
+        "key": "employees",
+        "label": "Global Employees",
+        "value": "8,100 (2025)",
+        "subtext": "Worldwide headcount",
+        "source": "Wikipedia Infobox (10-K)",
+        "as_of": "2025"
+      },
+      {
+        "key": "ticker",
+        "label": "Public Ticker",
+        "value": "NASDAQ: DDOG",
+        "subtext": "SIC 7372",
+        "source": "SEC EDGAR Submissions",
+        "as_of": "2026-12-10"
+      },
+      {
+        "key": "cik",
+        "label": "SEC CIK",
+        "value": "0001561550",
+        "subtext": "Inc. NV",
+        "source": "SEC EDGAR",
+        "as_of": "2026-12-10"
+      },
+      {
+        "key": "founded",
+        "label": "Founded",
+        "value": "2010",
+        "subtext": "New York City",
+        "source": "Wikipedia & Wikidata",
+        "as_of": "2026-12-10"
+      },
+      {
+        "key": "leadership_count",
+        "label": "Leadership & Board",
+        "value": "19",
+        "subtext": "10 Execs / 11 Board",
+        "source": "Official Leadership Page",
+        "as_of": "2026-12-10"
+      },
+      {
+        "key": "offices",
+        "label": "Global Offices",
+        "value": "35",
+        "subtext": "Worldwide locations",
+        "source": "Official Contact Page",
+        "as_of": "2026-12-10"
+      }
+    ],
+    "last_refreshed": "2026-12-10T05:54:25.458521+00:00",
+    "enrichment_engine": "rules",
+    "extra": {
+      "acquisitions_count": 19,
+      "partners_count": 6,
+      "wikidata_inception": "2010-00-00",
+      "wikidata_lei": "549300F6JNO0KRPO1K63"
+    }
+  },
+  "executives": [
+    {
+      "id": 1,
+      "name": "Olivier Pomel",
+      "normalized_name": "olivier pomel",
+      "title": "CEO & CO-FOUNDER",
+      "role_type": "Founder",
+      "is_founder": true,
+      "is_c_suite": true,
+      "is_board_member": true,
+      "is_ceo": true,
+      "department": "Executive Office",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/Oliver_Pomel.png?format=png&auto=format&fit=max&w=264",
+      "bio": "Prior to founding Datadog, Olivier Pomel built data systems for K-12 teachers as a VP, Technology for Wireless Generation, where he grew the development team from a handful of people to close to 100 of the best engineers in New York until the company\u2019s acquisition by News Corp. Before Wireless Generation, Olivier held software engineering positions at IBM Research and several internet startups. Olivier is an original author of the VLC media player and holds a MS, CS from the Ecole Centrale Paris.",
+      "linkedin_url": "https://www.linkedin.com/in/olivierpomel/",
+      "summary": "Prior to founding Datadog, Olivier Pomel built data systems for K-12 teachers as a VP, Technology for Wireless Generation, where he grew the development team from a handful of people to close to 100 of the best engineers in New York until the company\u2019s acquisition by News Corp. Before Wireless Generation, Olivier held software engineering positions at IBM Research and several internet startups.",
+      "prior_companies": [
+        "Wireless Generation",
+        "VLC media player",
+        "IBM Research",
+        "News Corp"
+      ],
+      "education": [
+        "MS \u2014 Ecole Centrale Paris"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "CEO & CO-FOUNDER",
+          "years": "Present"
+        },
+        {
+          "company": "Wireless Generation",
+          "role": "VP",
+          "years": null
+        },
+        {
+          "company": "VLC media player",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "IBM Research",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "News Corp",
+          "role": "VP",
+          "years": null
+        }
+      ],
+      "tenure_start": 2010,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 2,
+      "name": "Alexis L\u00ea-Qu\u00f4c",
+      "normalized_name": "alexis lequoc",
+      "title": "CTO & CO-FOUNDER",
+      "role_type": "Founder",
+      "is_founder": true,
+      "is_c_suite": true,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Executive Office",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/alexis-le-quoc-2025.png?format=png&auto=format&fit=max&w=264",
+      "bio": "Prior to founding Datadog, Alexis L\u00ea-Qu\u00f4c served as the Director of Operations for Wireless Generation, where he built the team and infrastructure that served more than four million students in 49 states. As a member of the original \u201cdevops\u201d movement, Alexis spent several years as a software engineer at IBM Research, Neomeo, and Orange, and he brings a strong focus on technical elegance and operational efficiency to Datadog. Alexis holds an MS, CS from the Ecole Centrale Paris and has presented sessions on cloud monitoring and server performance at many conferences, including AWS re:Invent, Monitorama, DevOpsDays, Velocity, and PyCon.",
+      "linkedin_url": "https://www.linkedin.com/in/alexislequoc/",
+      "summary": "Prior to founding Datadog, Alexis L\u00ea-Qu\u00f4c served as the Director of Operations for Wireless Generation, where he built the team and infrastructure that served more than four million students in 49 states. As a member of the original \u201cdevops\u201d movement, Alexis spent several years as a software engineer at IBM Research, Neomeo, and Orange, and he brings a strong focus on technical elegance and operational efficiency to Datadog.",
+      "prior_companies": [
+        "Wireless Generation",
+        "IBM Research",
+        "AWS"
+      ],
+      "education": [
+        "MS \u2014 Ecole Centrale Paris",
+        "Ecole Centrale Paris and has presented sessions on cloud monitoring and server performance at many conferences"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "CTO & CO-FOUNDER",
+          "years": "Present"
+        },
+        {
+          "company": "Wireless Generation",
+          "role": "Director of Operations for Wireless Generation",
+          "years": null
+        },
+        {
+          "company": "IBM Research",
+          "role": "software engineer",
+          "years": null
+        },
+        {
+          "company": "AWS",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": 2010,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 3,
+      "name": "Adam Blitzer",
+      "normalized_name": "adam blitzer",
+      "title": "CHIEF OPERATING OFFICER",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Operations",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/Adam_Blitzer.jpg?format=jpg&auto=format&fit=max&w=264",
+      "bio": "Adam Blitzer has over a decade of experience in the SaaS space. He was at Salesforce for eight years, culminating in his role as Executive Vice President and General Manager of Digital (Marketing Cloud, Commerce Cloud, and Experience Cloud). Prior to his time at Salesforce, Adam co-founded Pardot, which is now owned by Salesforce and is considered one of the top B2B marketing automation platforms in the industry. He holds a BA from Duke University.",
+      "linkedin_url": "https://www.linkedin.com/in/blitzer/",
+      "summary": "Adam Blitzer has over a decade of experience in the SaaS space. He was at Salesforce for eight years, culminating in his role as Executive Vice President and General Manager of Digital (Marketing Cloud, Commerce Cloud, and Experience Cloud).",
+      "prior_companies": [
+        "Salesforce",
+        "Pardot"
+      ],
+      "education": [
+        "BA \u2014 Duke University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "CHIEF OPERATING OFFICER",
+          "years": "Present"
+        },
+        {
+          "company": "Salesforce",
+          "role": "Vice President and General Manager of Digital (Marketing Cloud",
+          "years": null
+        },
+        {
+          "company": "Pardot",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 4,
+      "name": "David Galloreese",
+      "normalized_name": "david galloreese",
+      "title": "Chief People Officer",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Technology & Engineering",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/david_galloreese.png?format=png&auto=format&fit=max&w=264",
+      "bio": "David Galloreese has over 20 years of Human Resources experience, spanning the technology, financial services and retail industries. Prior to Datadog, David served as a Senior Advisor to McKinsey and Company and Advisor to multiple technology companies. David previously was the Chief HR Officer for Figma, Wells Fargo, Sam\u2019s Club and Head of Human Resources for Medallia. He holds a BA from UCLA and an MBA from NYU.",
+      "linkedin_url": null,
+      "summary": "David Galloreese has over 20 years of Human Resources experience, spanning the technology, financial services and retail industries. Prior to Datadog, David served as a Senior Advisor to McKinsey and Company and Advisor to multiple technology companies.",
+      "prior_companies": [
+        "McKinsey"
+      ],
+      "education": [
+        "BA \u2014 NYU",
+        "MBA"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "Chief People Officer",
+          "years": "Present"
+        },
+        {
+          "company": "McKinsey",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 5,
+      "name": "David Obstler",
+      "normalized_name": "david obstler",
+      "title": "CHIEF FINANCIAL OFFICER",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Finance",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/David_Obstler.png?format=png&auto=format&fit=max&w=264",
+      "bio": "David Obstler brings more than three decades of operational finance experience, with over two decades focused on technology companies. Prior to Datadog, David served as CFO of TravelClick, where he led global financial operations. David was appointed to the board of Braze in 2021. David has also held CFO roles at OpenLink Financial, MSCI Inc., Risk Metrics Group, and Pinnacor, as well as investment banking positions at JPMorgan, Lehman Brothers, and Goldman Sachs. David has a BA from Yale University and a MBA from Harvard Business School.",
+      "linkedin_url": "https://www.linkedin.com/in/david-obstler-15a495/",
+      "summary": "David Obstler brings more than three decades of operational finance experience, with over two decades focused on technology companies. Prior to Datadog, David served as CFO of TravelClick, where he led global financial operations.",
+      "prior_companies": [
+        "Harvard Business School",
+        "Goldman Sachs",
+        "JPMorgan"
+      ],
+      "education": [
+        "BA \u2014 Harvard Business School",
+        "MBA",
+        "Yale University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "CHIEF FINANCIAL OFFICER",
+          "years": "Present"
+        },
+        {
+          "company": "Harvard Business School",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "Goldman Sachs",
+          "role": "CFO",
+          "years": null
+        },
+        {
+          "company": "JPMorgan",
+          "role": "CFO",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 6,
+      "name": "Emilio Escobar",
+      "normalized_name": "emilio escobar",
+      "title": "Chief Information Security Officer",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Security",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/emilio-escobar-2025-v2.png?format=png&auto=format&fit=max&w=264",
+      "bio": "With two decades of experience in Information Security and Compliance, Emilio Escobar has worked at large enterprises, medium-sized companies, and governmental organizations. Previously, Emilio served as the VP of Information Security for Hulu, where he played a pivotal role in setting up key security functions. Prior to that, Emilio worked for PlayStation, where he built and ran the software security teams. Emilio\u2019s unique approach to security and compliance has always prioritized partnerships and people\u2014hiring the right talent to build the processes, procedures, and technologies that unite Security, Engineering, and Operations teams. Emilio holds a BS in Computer Science from the University of Puerto Rico.",
+      "linkedin_url": "https://www.linkedin.com/in/emilioesc",
+      "summary": "With two decades of experience in Information Security and Compliance, Emilio Escobar has worked at large enterprises, medium-sized companies, and governmental organizations. Previously, Emilio served as the VP of Information Security for Hulu, where he played a pivotal role in setting up key security functions.",
+      "prior_companies": [
+        "Hulu"
+      ],
+      "education": [
+        "BS \u2014 University of Puerto Rico"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "Chief Information Security Officer",
+          "years": "Present"
+        },
+        {
+          "company": "Hulu",
+          "role": "VP of Information Security for Hulu",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 7,
+      "name": "Kerry Acocella",
+      "normalized_name": "kerry acocella",
+      "title": "General Counsel",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Legal",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/kerry-acocella-2026.png?format=png&auto=format&fit=max&w=264",
+      "bio": "In her role as General Counsel, Kerry Acocella oversees all legal matters at Datadog from day-to-day compliance matters to strategic transactions. Prior to Datadog, Kerry held senior legal positions in public companies across a wide range of industries. Kerry began her legal career at Morrison & Foerster LLP. She received her J.D. from the Benjamin N. Cardozo School of Law and her B.S. in Psychology from the University of Georgia.",
+      "linkedin_url": "https://www.linkedin.com/in/kerry-acocella-9a12524/",
+      "summary": "In her role as General Counsel, Kerry Acocella oversees all legal matters at Datadog from day-to-day compliance matters to strategic transactions. Prior to Datadog, Kerry held senior legal positions in public companies across a wide range of industries.",
+      "prior_companies": [],
+      "education": [
+        "JD \u2014 Benjamin N",
+        "BS \u2014 University of Georgia"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "General Counsel",
+          "years": "Present"
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 8,
+      "name": "Sara Varni",
+      "normalized_name": "sara varni",
+      "title": "Chief Marketing Officer",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Marketing",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/sara_varni.jpeg?format=jpg&auto=format&fit=max&w=264",
+      "bio": "Sara Varni has over 15 years of experience bringing enterprise software products to market. Prior to Datadog, she served as CMO of Attentive, a leader in SMS marketing, as well as the CMO of Twilio where she bridged the developer and enterprise markets. Sara started her career at Salesforce where she spent over 10 years in various leadership roles, ultimately managing marketing for their flagship product. She holds a BS from Bucknell University and an MBA from the Anderson School of Management at UCLA.",
+      "linkedin_url": "https://www.linkedin.com/in/saravarnibright/",
+      "summary": "Sara Varni has over 15 years of experience bringing enterprise software products to market. Prior to Datadog, she served as CMO of Attentive, a leader in SMS marketing, as well as the CMO of Twilio where she bridged the developer and enterprise markets.",
+      "prior_companies": [
+        "Salesforce",
+        "Twilio"
+      ],
+      "education": [
+        "BS \u2014 Anderson School of Management at UCLA",
+        "MBA",
+        "Bucknell University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "Chief Marketing Officer",
+          "years": "Present"
+        },
+        {
+          "company": "Salesforce",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "Twilio",
+          "role": "CMO",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 9,
+      "name": "Sean Walters",
+      "normalized_name": "sean walters",
+      "title": "Chief Revenue Officer",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Sales & Revenue",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/sean-walters-2024.png?format=png&auto=format&fit=max&w=264",
+      "bio": "With over two decades in enterprise software sales, Sean Walters brings deep experience to his role of Chief Revenue Officer. He joined Datadog in 2018 and was previously the Senior Vice President of Sales at the company. Prior to joining Datadog, Sean held sales leadership positions at technology companies including Medallia and IBM. Sean holds a Bachelors of Science in Marketing from Rowan University.",
+      "linkedin_url": "https://www.linkedin.com/in/sean-walters-6825154/",
+      "summary": "With over two decades in enterprise software sales, Sean Walters brings deep experience to his role of Chief Revenue Officer. He joined Datadog in 2018 and was previously the Senior Vice President of Sales at the company.",
+      "prior_companies": [
+        "IBM"
+      ],
+      "education": [
+        "Rowan University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "Chief Revenue Officer",
+          "years": "Present"
+        },
+        {
+          "company": "IBM",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 10,
+      "name": "Yanbing Li",
+      "normalized_name": "yanbing li",
+      "title": "CHIEF PRODUCT OFFICER",
+      "role_type": "C-Suite",
+      "is_founder": false,
+      "is_c_suite": true,
+      "is_board_member": false,
+      "is_ceo": false,
+      "department": "Technology & Engineering",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/yanbing_li.png?format=png&auto=format&fit=max&w=264",
+      "bio": "Dr. Yanbing Li is a global business and technology leader with extensive experience in product, engineering, large-scale P&L and global operations. Prior to joining Datadog, Li was the Senior Vice President of Engineering at Aurora. Before Aurora, she was Vice President of Product and Engineering at Google where her portfolio included Google Cloud Commerce, Cloud Operations and Service Infrastructure. Prior to Google, Li held multiple executive leadership positions at VMware, including Senior Vice President and General Manager for the Storage and Availability Business Unit. Li holds a Ph.D degree from Princeton University, a master's degree from Cornell University and a bachelor\u2019s degree from Tsinghua University. She completed the Stanford Executive Program from Stanford Graduate School of Business in 2014.",
+      "linkedin_url": "https://www.linkedin.com/in/yanbingli/",
+      "summary": "Dr. Yanbing Li is a global business and technology leader with extensive experience in product, engineering, large-scale P&L and global operations.",
+      "prior_companies": [
+        "Google",
+        "VMware"
+      ],
+      "education": [
+        "PhD \u2014 Princeton University",
+        "Cornell University",
+        "Tsinghua University",
+        "Stanford"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "CHIEF PRODUCT OFFICER",
+          "years": "Present"
+        },
+        {
+          "company": "Google",
+          "role": "Vice President of Product and Engineering at Google where her portfolio included Google Cloud Commerce",
+          "years": null
+        },
+        {
+          "company": "VMware",
+          "role": "executive",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 11,
+      "name": "Ami Vora",
+      "normalized_name": "ami vora",
+      "title": "Independent Board Member",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/ami-vora.jpg?format=jpg&auto=format&fit=max&w=264",
+      "bio": "Ami Vora brings over 20 years of experience leading product and design teams for some of the most widely used products in the world. She is currently Head of Product at AI safety and research company Anthropic, prior to which she was Chief Product Officer at Faire, a global wholesale marketplace for independent brands and retailers. Before that, Vora led product and design for WhatsApp, one of the most-used and most-loved apps in the world. She held several prior roles at Meta, including Vice President and Head of Product for Facebook Ads, scaling Instagram, and launching Facebook's developer platform. Vora began her career at Microsoft, building tools for developers. She holds a BA in Computer Science from Harvard University.",
+      "linkedin_url": "https://www.linkedin.com/in/amvora/",
+      "summary": "Ami Vora brings over 20 years of experience leading product and design teams for some of the most widely used products in the world. She is currently Head of Product at AI safety and research company Anthropic, prior to which she was Chief Product Officer at Faire, a global wholesale marketplace for independent brands and retailers.",
+      "prior_companies": [
+        "Instagram",
+        "Microsoft",
+        "Facebook",
+        "WhatsApp",
+        "Meta"
+      ],
+      "education": [
+        "BA \u2014 Harvard University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog (Board)",
+          "role": "Independent Board Member",
+          "years": "Present"
+        },
+        {
+          "company": "Instagram",
+          "role": "Vice President and Head of Product for Facebook Ads",
+          "years": null
+        },
+        {
+          "company": "Microsoft",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "Facebook",
+          "role": "Vice President and Head of Product for Facebook Ads",
+          "years": null
+        },
+        {
+          "company": "WhatsApp",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "Meta",
+          "role": "Vice President and Head of Product for Facebook Ads",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 12,
+      "name": "Amit Agarwal",
+      "normalized_name": "amit agarwal",
+      "title": "Founder & CEO, STLabs",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/Amit_Agarwal.jpg?format=jpg&auto=format&fit=max&w=264",
+      "bio": "Amit Agarwal is the founder and CEO of STLabs. He is the former President of Datadog and a former General Partner at ICONIQ Capital. With 25 years of experience in enterprise software, Amit has held a range of business strategy and technical management roles focused on bringing new products to market. During his 13 years at Datadog, he served as President and, before that, Chief Product Officer \u2014 shaping the company's product strategy and scaling its sales, marketing, and operations capabilities. Earlier in his career, Amit held product management roles at Quest Software (now Dell), Datamirror (now IBM), and Embarcadero Technologies, along with technical roles at 3D-medical imaging and mobile encryption software companies. Amit holds an MBA from the Schulich School of Business and a Master's in Computer Science from Dalhousie University.",
+      "linkedin_url": "https://www.linkedin.com/in/amitto/",
+      "summary": "Amit Agarwal is the founder and CEO of STLabs. He is the former President of Datadog and a former General Partner at ICONIQ Capital.",
+      "prior_companies": [
+        "Embarcadero Technologies",
+        "ICONIQ Capital",
+        "Quest Software",
+        "Datamirror",
+        "STLabs",
+        "IBM"
+      ],
+      "education": [
+        "MBA \u2014 Schulich School of Business",
+        "Dalhousie University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "Founder & CEO, STLabs",
+          "years": "Present"
+        },
+        {
+          "company": "Embarcadero Technologies",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "ICONIQ Capital",
+          "role": "President",
+          "years": null
+        },
+        {
+          "company": "Quest Software",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "Datamirror",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "STLabs",
+          "role": "CEO",
+          "years": null
+        },
+        {
+          "company": "IBM",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 13,
+      "name": "Dev Ittycheria",
+      "normalized_name": "dev ittycheria",
+      "title": "Independent Board Member",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/Dev_Ittycheria.png?format=png&auto=format&fit=max&w=264",
+      "bio": "Dev Ittycheria is the former President & CEO of MongoDB, where he led its IPO in 2017\u2014the first public offering of a database company in more than 25 years. He's currently a Board Member. Previously, he was Managing Director at OpenView Venture Partners, Venture Partner at Greylock Partners, and co-founder of BladeLogic, which was acquired by BMC for $900 million. Following this acquisition, Dev served as President of BMC, overseeing a business with $1.4 billion in annual revenue. Dev was appointed to the board of Altimeter Growth Corporation in 2020, a public special purpose investment vehicle formed to invest in a technology company. Dev graduated from Rutgers University with a BS in Electrical Engineering, was honored with the Medal of Excellence, and was recognized by the School of Engineering as its 2010 Alumnus of the Year.",
+      "linkedin_url": "https://www.linkedin.com/in/dittycheria/",
+      "summary": "Dev Ittycheria is the former President & CEO of MongoDB, where he led its IPO in 2017\u2014the first public offering of a database company in more than 25 years. He's currently a Board Member.",
+      "prior_companies": [
+        "BladeLogic",
+        "MongoDB"
+      ],
+      "education": [
+        "BS",
+        "Rutgers University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog (Board)",
+          "role": "Independent Board Member",
+          "years": "Present"
+        },
+        {
+          "company": "BladeLogic",
+          "role": "Director at OpenView Venture Partners",
+          "years": null
+        },
+        {
+          "company": "MongoDB",
+          "role": "President",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 14,
+      "name": "Dominic Phillips",
+      "normalized_name": "dominic phillips",
+      "title": "Independent Board Member",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/dominic-phillips-2025.jpg?format=jpg&auto=format&fit=max&w=264",
+      "bio": "Dominic is EVP and Chief Financial Officer at Samsara, where he leads the company's global financial operations, including strategic finance, accounting, procurement, tax, treasury, corporate development, investor relations, IT, and security. He brings more than two decades of experience helping to scale high-growth enterprise software companies through periods of rapid expansion and strong execution. Prior to Samsara, Dominic served as Vice President, Finance and Head of Corporate Development at ServiceNow, where he led FP&A, investor relations, treasury, and corporate development, supporting the company's significant growth. Earlier in his career, Dominic was a Vice President in Morgan Stanley's technology investment banking group, advising technology companies on complex financings and strategic transactions. Dominic holds a BS in Business from Cal Poly, San Luis Obispo, an MBA from UC Berkeley, and is a Certified Public Accountant (inactive).",
+      "linkedin_url": null,
+      "summary": "Dominic is EVP and Chief Financial Officer at Samsara, where he leads the company's global financial operations, including strategic finance, accounting, procurement, tax, treasury, corporate development, investor relations, IT, and security. He brings more than two decades of experience helping to scale high-growth enterprise software companies through periods of rapid expansion and strong execution.",
+      "prior_companies": [
+        "Morgan Stanley",
+        "ServiceNow",
+        "Samsara"
+      ],
+      "education": [
+        "BS \u2014 Cal Poly",
+        "MBA \u2014 UC Berkeley"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog (Board)",
+          "role": "Independent Board Member",
+          "years": "Present"
+        },
+        {
+          "company": "Morgan Stanley",
+          "role": "Vice President in Morgan Stanley's technology investment banking group",
+          "years": null
+        },
+        {
+          "company": "ServiceNow",
+          "role": "Vice President",
+          "years": null
+        },
+        {
+          "company": "Samsara",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 15,
+      "name": "Julie Richardson",
+      "normalized_name": "julie richardson",
+      "title": "Independent Board Member and Audit Chair",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/Julie_Richardson.png?format=png&auto=format&fit=max&w=264",
+      "bio": "Julie Richardson spent over 25 years on Wall Street as a specialist in telecom, media, and technology. She began her career with 10 years at Merrill Lynch, then moved to JP Morgan where she headed an investment banking group. In 2003 she moved into private equity as head of the NY Office of Providence Equity Partners, where she spearheaded many investments and buyouts. Julie chairs the audit committee at Datadog and serves on the board of UBS.",
+      "linkedin_url": "https://www.linkedin.com/in/julie-richardson-0aa475/",
+      "summary": "Julie Richardson spent over 25 years on Wall Street as a specialist in telecom, media, and technology. She began her career with 10 years at Merrill Lynch, then moved to JP Morgan where she headed an investment banking group.",
+      "prior_companies": [
+        "Providence Equity"
+      ],
+      "education": [],
+      "career_timeline": [
+        {
+          "company": "Datadog (Board)",
+          "role": "Independent Board Member and Audit Chair",
+          "years": "Present"
+        },
+        {
+          "company": "Providence Equity",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 16,
+      "name": "Matt Jacobson",
+      "normalized_name": "matt jacobson",
+      "title": "General Partner, ICONIQ Capital",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/matt-jacobson.jpeg?format=jpg&auto=format&fit=max&w=264",
+      "bio": "Matt Jacobson is a Partner at ICONIQ, an investment firm where he has worked since September 2013 and serves on the firm\u2019s Executive, Investment and Management committees. He currently serves on the board of directors of Datadog, GitLab, Relativity, Omni Analytics,Braintrust Data, Standard Template Labs, BambooHR, Miro, Collibra, UnifyApps, AdaptiveML. Matt also helped lead ICONIQ\u2019s investments in Anthropic, Snowflake, Sierra, Adyen, Glean, NinjaOne, Procore, ServiceTitan, Coupa, Robinhood, CrowdStrike, Braze, Pigment and others.Prior to joining ICONIQ, Matt held investing roles at Battery Ventures and Technology CrossoverVentures and operating roles at Groupon. Matt received his B.S. in Economics from The Wharton School of the University of Pennsylvania.",
+      "linkedin_url": "https://www.linkedin.com/in/matthew-jacobson-4645106/",
+      "summary": "Matt Jacobson is a Partner at ICONIQ, an investment firm where he has worked since September 2013 and serves on the firm\u2019s Executive, Investment and Management committees. He currently serves on the board of directors of Datadog, GitLab, Relativity, Omni Analytics,Braintrust Data, Standard Template Labs, BambooHR, Miro, Collibra, UnifyApps, AdaptiveML.",
+      "prior_companies": [
+        "CrowdStrike",
+        "Snowflake",
+        "ICONIQ",
+        "Coupa"
+      ],
+      "education": [
+        "BS \u2014 The Wharton School of the University of Pennsylvania"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog (Board)",
+          "role": "General Partner, ICONIQ Capital",
+          "years": "Present"
+        },
+        {
+          "company": "CrowdStrike",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "Snowflake",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "ICONIQ",
+          "role": "Partner",
+          "years": null
+        },
+        {
+          "company": "Coupa",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 17,
+      "name": "Michael Callahan",
+      "normalized_name": "michael callahan",
+      "title": "Co-founder, Awake Security",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/Michael_Callahan.png?format=png&auto=format&fit=max&w=264",
+      "bio": "Before he co-founded Awake Security, Michael Callahan was CTO and Co-founder of PolyServe, which built mission-critical shared-data storage clustering software for Linux and Windows. A Greylock Partners portfolio company, PolyServe was acquired by HP in 2007. Previously, Michael served as Director of Advanced Development at Ask Jeeves, an early natural-language search engine. Michael graduated summa cum laude from Harvard University and was both a Rhodes Scholar and a Junior Research Fellow in Mathematics at Oxford University, where his research focused on differential geometry, topology, gauge theory, and the application of massively parallel architectures to computer vision.",
+      "linkedin_url": "https://www.linkedin.com/in/callahanm/",
+      "summary": "Before he co-founded Awake Security, Michael Callahan was CTO and Co-founder of PolyServe, which built mission-critical shared-data storage clustering software for Linux and Windows. A Greylock Partners portfolio company, PolyServe was acquired by HP in 2007.",
+      "prior_companies": [
+        "Awake Security",
+        "HP"
+      ],
+      "education": [
+        "Harvard University",
+        "Oxford University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog",
+          "role": "Co-founder, Awake Security",
+          "years": "Present"
+        },
+        {
+          "company": "Awake Security",
+          "role": "CTO",
+          "years": null
+        },
+        {
+          "company": "HP",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 18,
+      "name": "Shardul Shah",
+      "normalized_name": "shardul shah",
+      "title": "Partner, Index Ventures",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/Shardul_Shah.png?format=png&auto=format&fit=max&w=264",
+      "bio": "Shardul Shah joined Index Ventures in 2008, specializing in infrastructure, security, and software. Shardul is currently involved in the boards of multiple private technology companies, including AttackIQ, Inc., Brightback Inc., Castle Intelligence, Inc., Expel Inc., Gatsby, Inc. and Iterable, Inc., and has supported investments in Moleskine, Squarespace, Dropbox, Centrify, Stack Exchange, and Koality (acquired by Docker). Shardul holds a BA in Economics and a BA in Biology (with a specialization in Immunology) from the University of Chicago.",
+      "linkedin_url": "https://www.linkedin.com/in/shardul-shah-3589062/",
+      "summary": "Shardul Shah joined Index Ventures in 2008, specializing in infrastructure, security, and software. Shardul is currently involved in the boards of multiple private technology companies, including AttackIQ, Inc., Brightback Inc., Castle Intelligence, Inc., Expel Inc., Gatsby, Inc.",
+      "prior_companies": [
+        "Index Ventures",
+        "Dropbox"
+      ],
+      "education": [
+        "BA",
+        "University of Chicago"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog (Board)",
+          "role": "Partner, Index Ventures",
+          "years": "Present"
+        },
+        {
+          "company": "Index Ventures",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        },
+        {
+          "company": "Dropbox",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    },
+    {
+      "id": 19,
+      "name": "Titilope Cole",
+      "normalized_name": "titilope cole",
+      "title": "Independent Board Member",
+      "role_type": "Board",
+      "is_founder": false,
+      "is_c_suite": false,
+      "is_board_member": true,
+      "is_ceo": false,
+      "department": "Board of Directors",
+      "photo_url": "https://corp.dd-static.net/img/Portraits/TitiCole.jpeg?format=jpg&auto=format&fit=max&w=264",
+      "bio": "From 2022 to January 2025, Titi Cole served as Citigroup\u2019s CEO of Legacy Franchises and member of the Executive Management Team, overseeing the bank\u2019s consumer business in Asia, EMEA and Mexico. Titi has more than 25 years of experience in the Financial Services industry and has held senior leadership roles at several large global banks and McKinsey & Company. Since January 2025, she has served as a director of Citigroup Inc. She earned a Bachelor of Economics degree from the University of Ibadan in Nigeria and a MBA from Northwestern University's Kellogg School of Management. Titi also serves on the Board of Trustees for CARE USA and the Queens University of Charlotte, and is a member of the Council on Foreign Relations, CFR and The Executive Leadership Council, ELC.",
+      "linkedin_url": "https://www.linkedin.com/in/titi-cole-680ab37",
+      "summary": "From 2022 to January 2025, Titi Cole served as Citigroup\u2019s CEO of Legacy Franchises and member of the Executive Management Team, overseeing the bank\u2019s consumer business in Asia, EMEA and Mexico. Titi has more than 25 years of experience in the Financial Services industry and has held senior leadership roles at several large global banks and McKinsey & Company.",
+      "prior_companies": [
+        "McKinsey"
+      ],
+      "education": [
+        "MBA \u2014 Northwestern University's Kellogg School of Management",
+        "University of Ibadan in Nigeria and a MBA from Northwestern University",
+        "Queens University"
+      ],
+      "career_timeline": [
+        {
+          "company": "Datadog (Board)",
+          "role": "Independent Board Member",
+          "years": "Present"
+        },
+        {
+          "company": "McKinsey",
+          "role": "Leadership / Engineering Role",
+          "years": null
+        }
+      ],
+      "tenure_start": null,
+      "age": null,
+      "compensation_usd": null,
+      "enrichment_engine": "rules",
+      "source_url": "https://www.datadoghq.com/about/leadership/",
+      "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    }
+  ],
+  "locations": [
+    {
+      "id": 1,
+      "city": "New York",
+      "country": "USA",
+      "region": "North America",
+      "address": "620 8th Ave 45th Floor New York, NY 10018 USA",
+      "maps_url": "https://maps.google.com/?q=620%208th%20Ave, 45th%20Floor, New%20York, NY 10018 USA",
+      "lat": 40.7575,
+      "lon": -73.9897,
+      "is_hq": true,
+      "hq_label": "Global Headquarters",
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 2,
+      "city": "Paris",
+      "country": "France",
+      "region": "Europe/Middle East",
+      "address": "21 Rue de Ch\u00e2teaudun 6th Floor Paris, 75009 France",
+      "maps_url": "https://maps.google.com/?q=21%20Rue%20de%20Ch%c3%a2teaudun, 6th%20Floor, Paris,  75009 France",
+      "lat": 48.8768,
+      "lon": 2.3404,
+      "is_hq": true,
+      "hq_label": "European Headquarters",
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 3,
+      "city": "Bellevue",
+      "country": "USA",
+      "region": "North America",
+      "address": "800 Bellevue Way NE Bellevue, WA 98004 USA",
+      "maps_url": "https://maps.google.com/?q=800%20Bellevue%20Way%20NE, , Bellevue, WA 98004 USA",
+      "lat": 47.6177,
+      "lon": -122.2015,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 4,
+      "city": "Boston",
+      "country": "USA",
+      "region": "North America",
+      "address": "225 Franklin Street 24th Floor Boston, MA 02110 USA",
+      "maps_url": "https://maps.google.com/?q=225%20Franklin%20Street, 24th%20Floor, Boston, MA 02110 USA",
+      "lat": 42.3563,
+      "lon": -71.0528,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 5,
+      "city": "Chicago",
+      "country": "USA",
+      "region": "North America",
+      "address": "625 W Adams St Chicago, IL 60661 USA",
+      "maps_url": "https://maps.google.com/?q=625%20W%20Adams%20St, , Chicago, IL 60661 USA",
+      "lat": 41.8794,
+      "lon": -87.6435,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 6,
+      "city": "Denver",
+      "country": "USA",
+      "region": "North America",
+      "address": "370 17th Street 33rd Floor Denver, CO 80202 USA",
+      "maps_url": "https://maps.google.com/?q=370%2017th%20Street, 33rd%20Floor, Denver, CO 80202 USA",
+      "lat": 39.7445,
+      "lon": -104.9905,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 7,
+      "city": "Pittsburgh",
+      "country": "USA",
+      "region": "North America",
+      "address": "Spaces Bakery Square 6425 Living Place Suite 200 Pittsburgh, PA 15206 USA",
+      "maps_url": "https://maps.google.com/?q=Spaces%20Bakery%20Square, 6425%20Living%20Place%20Suite%20200, Pittsburgh, PA 15206 USA",
+      "lat": 40.4567,
+      "lon": -79.9142,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 8,
+      "city": "San Francisco",
+      "country": "USA",
+      "region": "North America",
+      "address": "50 Fremont Street 35th Floor San Francisco, CA 94105 USA",
+      "maps_url": "https://maps.google.com/?q=50%20Fremont%20Street, 35th%20Floor, San%20Francisco, CA 94105 USA",
+      "lat": 37.7905,
+      "lon": -122.3965,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 9,
+      "city": "Mexico City",
+      "country": "Mexico",
+      "region": "Latin America",
+      "address": "Lago Alberto 375, An\u00e1huac Secc, Miguel Hidalgo CDMX 11320 Mexico",
+      "maps_url": "https://maps.google.com/?q=Lago%20Alberto%20375%2c%20An%c3%a1huac, Secc%2c%20Miguel%20Hidalgo, , CDMX 11320 Mexico",
+      "lat": 19.4408,
+      "lon": -99.1886,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 10,
+      "city": "S\u00e3o Paulo",
+      "country": "Brazil",
+      "region": "Latin America",
+      "address": "Av. das Na\u00e7\u00f5es Unidas, 12901 Torre Norte, Brooklin Paulista S\u00e3o Paulo, SP 04578-910 Brazil",
+      "maps_url": "https://maps.google.com/?q=Av.%20das%20Na%c3%a7%c3%b5es%20Unidas%2c%2012901, Torre%20Norte%2c%20Brooklin%20Paulista, S%c3%a3o%20Paulo, SP 04578-910 Brazil",
+      "lat": -23.6114,
+      "lon": -46.6968,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 11,
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "region": "Europe/Middle East",
+      "address": "Herengracht 601 Amsterdam, 1017 CE Netherlands",
+      "maps_url": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x47c60b15e5000227:0x374cbb17c73396b?sa=X&ved=1t:8290&ictx=111",
+      "lat": 52.3649,
+      "lon": 4.8965,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 12,
+      "city": "Bordeaux",
+      "country": "France",
+      "region": "Europe/Middle East",
+      "address": "29 Rue Boudet Bordeaux, 33000 France",
+      "maps_url": "https://maps.google.com/?q=29%20Rue%20Boudet, , Bordeaux,  33000 France",
+      "lat": 44.8473,
+      "lon": -0.5764,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 13,
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "region": "Europe/Middle East",
+      "address": "Frederiksborggade 15 2nd and 3rd floors Copenhagen, 1360 K\u00f8benhavn Denmark",
+      "maps_url": "https://maps.google.com/?q=Frederiksborggade%2015, 2nd%20and%203rd%20floors, Copenhagen,  1360%20K%c3%b8benhavn Denmark",
+      "lat": 55.6838,
+      "lon": 12.5718,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 14,
+      "city": "Dubai",
+      "country": "UAE",
+      "region": "Europe/Middle East",
+      "address": "Al Marsa Street Marina Plaza Dubai, United Arab Emirates",
+      "maps_url": "https://maps.google.com/?q=Al%20Marsa%20Street, Marina%20Plaza, Dubai,   United%20Arab%20Emirates",
+      "lat": 25.0706,
+      "lon": 55.1404,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 15,
+      "city": "Dublin",
+      "country": "Ireland",
+      "region": "Europe/Middle East",
+      "address": "4th Floor, 1 Dockland Central, Guild Street Dublin 1, D01 E4X0 Ireland",
+      "maps_url": "https://maps.google.com/?q=4th%20Floor%2c%201%20Dockland%20Central%2c, Guild%20Street, Dublin%201,  D01%20E4X0 Ireland",
+      "lat": 53.3489,
+      "lon": -6.2432,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 16,
+      "city": "Grenoble",
+      "country": "France",
+      "region": "Europe/Middle East",
+      "address": "96-100 Rue F\u00e9lix Esclangon Grenoble, 38000 France",
+      "maps_url": "https://maps.google.com/?q=96-100%20Rue%20F%c3%a9lix%20Esclangon, , Grenoble,  38000 France",
+      "lat": 45.1885,
+      "lon": 5.716,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 17,
+      "city": "Hamburg",
+      "country": "Germany",
+      "region": "Europe/Middle East",
+      "address": "Gerhofstra\u00dfe 1-3 Hamburg, 20354 Germany",
+      "maps_url": "https://maps.google.com/?q=Gerhofstra%c3%9fe%201-3, , Hamburg,  20354 Germany",
+      "lat": 53.5539,
+      "lon": 9.9911,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 18,
+      "city": "Lisboa",
+      "country": "Portugal",
+      "region": "Europe/Middle East",
+      "address": "Pra\u00e7a Marqu\u00eas de Pombal 2 Lisboa, 1250-160 Portugal",
+      "maps_url": "https://maps.google.com/?q=Pra%c3%a7a%20Marqu%c3%aas%20de%20Pombal%202, , Lisboa,  1250-160 Portugal",
+      "lat": 38.7253,
+      "lon": -9.15,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 19,
+      "city": "London",
+      "country": "UK",
+      "region": "Europe/Middle East",
+      "address": "48-50 Cowcross St London, EC1M 3HP United Kingdom",
+      "maps_url": "https://maps.google.com/?q=48-50%20Cowcross%20St, , London,  EC1M%203HP United%20Kingdom",
+      "lat": 51.5208,
+      "lon": -0.1021,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 20,
+      "city": "Lyon",
+      "country": "France",
+      "region": "Europe/Middle East",
+      "address": "15 rue des Cuirassiers Lyon, 69003 France",
+      "maps_url": "https://maps.google.com/?q=15%20rue%20des%20Cuirassiers, , Lyon,  69003 France",
+      "lat": 45.7604,
+      "lon": 4.8559,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 21,
+      "city": "Madrid",
+      "country": "Spain",
+      "region": "Europe/Middle East",
+      "address": "Calle de Goya, 36 Madrid, 28001 Spain",
+      "maps_url": "https://www.google.com/maps/place/Datadog/@40.424886,-3.6817267,19z/data=!3m2!4b1!5s0xd4228fd2c6de515:0xc24723409fc6ea39!4m6!3m5!1s0xd4229d0aeddca61:0x285c86a6b642fec9!8m2!3d40.424886!4d-3.681083!16s%2Fg%2F11h6v0vqlv?entry=ttu",
+      "lat": 40.4168,
+      "lon": -3.7038,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 22,
+      "city": "Montpellier",
+      "country": "France",
+      "region": "Europe/Middle East",
+      "address": "23 rue Saint Guilhem Montpellier, 34000 France",
+      "maps_url": "https://maps.google.com/?q=23%20rue%20Saint%20Guilhem, , Montpellier,  34000 France",
+      "lat": 43.6119,
+      "lon": 3.8772,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 23,
+      "city": "Nantes",
+      "country": "France",
+      "region": "Europe/Middle East",
+      "address": "17 boulevard de Berlin Nantes, 44000 France",
+      "maps_url": "https://maps.google.com/?q=17%20boulevard%20de%20Berlin, , Nantes,  44000 France",
+      "lat": 47.2116,
+      "lon": -1.5476,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 24,
+      "city": "Sophia Antipolis",
+      "country": "France",
+      "region": "Europe/Middle East",
+      "address": "850 Rue Albert Einstein Sophia Antipolis, 06560 Valbonne France",
+      "maps_url": "https://maps.google.com/?q=850%20Rue%20Albert%20Einstein, , Sophia%20Antipolis,  06560%20Valbonne France",
+      "lat": 43.6164,
+      "lon": 7.0552,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 25,
+      "city": "Stockholm",
+      "country": "Sweden",
+      "region": "Europe/Middle East",
+      "address": "Convendum Brahegatan 10 Stockholm, 114 37 Sweden",
+      "maps_url": "https://maps.google.com/?q=Convendum, Brahegatan%2010, Stockholm,  114%2037 Sweden",
+      "lat": 59.3389,
+      "lon": 18.0757,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 26,
+      "city": "Tel Aviv-Yafo",
+      "country": "Israel",
+      "region": "Europe/Middle East",
+      "address": "Yigal Alon St 114 Tel Aviv-Yafo, Israel",
+      "maps_url": "https://maps.google.com/?q=Yigal%20Alon%20St%20114, , Tel%20Aviv-Yafo,   Israel",
+      "lat": 32.0715,
+      "lon": 34.7937,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 27,
+      "city": "Bengaluru",
+      "country": "India",
+      "region": "Asia/Pacific",
+      "address": "Princeville, Ground floor off Intermediate Ring Road, Embassy Golf Links Business Park, Domlur Bengaluru, Karnataka 560071 India",
+      "maps_url": "https://maps.google.com/?q=Princeville%2c%20Ground%20floor, off%20Intermediate%20Ring%20Road%2c%20Embassy%20Golf%20Links%20Business%20Park%2c%20Domlur, Bengaluru, Karnataka 560071 India",
+      "lat": 12.9507,
+      "lon": 77.6426,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 28,
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "region": "Asia/Pacific",
+      "address": "District 8 SCBD, Revenue Tower 27th floor, Jl. Jend. Sudirman kav 52-53 No.Lot 13 RT.5/RW.3, Senayan, Kec. Kby. Baru, Kota Jakarta Selatan Daerah Khusus Ibukota Jakarta, 12190 Indonesia",
+      "maps_url": "https://maps.google.com/?q=District%208%20SCBD%2c%20Revenue%20Tower%2027th%20floor%2c%20Jl.%20Jend.%20Sudirman%20kav%2052-53%20No.Lot%2013, RT.5%2fRW.3%2c%20Senayan%2c%20Kec.%20Kby.%20Baru%2c%20Kota%20Jakarta%20Selatan, Daerah%20Khusus%20Ibukota%20Jakarta,  12190 Indonesia",
+      "lat": -6.2286,
+      "lon": 106.8091,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 29,
+      "city": "Melbourne",
+      "country": "Australia",
+      "region": "Asia/Pacific",
+      "address": "222 Exhibition Street Melbourne, VIC 3000 Australia",
+      "maps_url": "https://maps.google.com/?q=222%20Exhibition%20Street, , Melbourne, VIC 3000 Australia",
+      "lat": -37.8099,
+      "lon": 144.9693,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 30,
+      "city": "Mumbai",
+      "country": "India",
+      "region": "Asia/Pacific",
+      "address": "BKC, C-20, G Block Bandra-Kurla Complex Mumbai, MH 400051 India",
+      "maps_url": "https://maps.google.com/?q=BKC%2c%20C-20%2c%20G%20Block, Bandra-Kurla%20Complex, Mumbai, MH 400051 India",
+      "lat": 19.0653,
+      "lon": 72.8681,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 31,
+      "city": "Osaka",
+      "country": "Japan",
+      "region": "Asia/Pacific",
+      "address": "Yodobashi Umeda Tower 8th floor 1-1 Ofuka-cho, Kita-ku, Osaka-shi Osaka, 530-0011 Japan",
+      "maps_url": "https://maps.google.com/?q=Yodobashi%20Umeda%20Tower%208th%20floor, 1-1%20Ofuka-cho%2c%20Kita-ku%2c%20Osaka-shi, Osaka,  530-0011 Japan",
+      "lat": 34.7059,
+      "lon": 135.4959,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 32,
+      "city": "Seoul",
+      "country": "South Korea",
+      "region": "Asia/Pacific",
+      "address": "13F Bithumb Financial Tower 129 Teheran-ro, Gangnam-gu Seoul, 06133 Korea",
+      "maps_url": "https://maps.google.com/?q=13F%20Bithumb%20Financial%20Tower, 129%20Teheran-ro%2c%20Gangnam-gu, Seoul,  06133 Korea",
+      "lat": 37.4995,
+      "lon": 127.0329,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 33,
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "Asia/Pacific",
+      "address": "38 Beach Road, #10-11, Level 10 South Beach Tower Singapore 189767",
+      "maps_url": "https://maps.google.com/?q=38%20Beach%20Road%2c%20%2310-11%2c%20Level%2010, South%20Beach%20Tower, Singapore%20189767,",
+      "lat": 1.2953,
+      "lon": 103.8562,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 34,
+      "city": "Sydney",
+      "country": "Australia",
+      "region": "Asia/Pacific",
+      "address": "Level 3, Tower 3, International Towers 300 Barangaroo Avenue, Barangaroo Sydney, NSW 2000 Australia",
+      "maps_url": "https://maps.google.com/?q=Level%203%2c%20Tower%203%2c%20International%20Towers, 300%20Barangaroo%20Avenue%2c%20Barangaroo, Sydney, NSW 2000 Australia",
+      "lat": -33.8647,
+      "lon": 151.2016,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    },
+    {
+      "id": 35,
+      "city": "Tokyo",
+      "country": "Japan",
+      "region": "Asia/Pacific",
+      "address": "JP Tower 19th Floor 2-7-2 Marunouchi, Chiyoda-ku Tokyo, 100-7019 Japan",
+      "maps_url": "https://maps.google.com/?q=JP%20Tower%2019th%20Floor, 2-7-2%20Marunouchi%2c%20Chiyoda-ku, Tokyo,  100-7019 Japan",
+      "lat": 35.6797,
+      "lon": 139.7647,
+      "is_hq": false,
+      "hq_label": null,
+      "source_url": "https://www.datadoghq.com/about/contact/"
+    }
+  ],
+  "network": {
+    "nodes": [
+      {
+        "id": "company:datadog",
+        "label": "Datadog, Inc.",
+        "node_type": "Company",
+        "subtitle": "NASDAQ: DDOG",
+        "date": "2010",
+        "source_url": "https://www.datadoghq.com/"
+      },
+      {
+        "id": "founder:olivier_pomel",
+        "label": "Olivier Pomel",
+        "node_type": "Founder",
+        "subtitle": "CEO & CO-FOUNDER",
+        "date": "2010",
+        "source_url": "https://www.datadoghq.com/about/leadership/"
+      },
+      {
+        "id": "founder:alexis_lequoc",
+        "label": "Alexis L\u00ea-Qu\u00f4c",
+        "node_type": "Founder",
+        "subtitle": "CTO & CO-FOUNDER",
+        "date": "2010",
+        "source_url": "https://www.datadoghq.com/about/leadership/"
+      },
+      {
+        "id": "investor:index_ventures",
+        "label": "Index Ventures",
+        "node_type": "Investor",
+        "subtitle": "Venture Investor (Board: Shardul Shah)",
+        "date": null,
+        "source_url": "https://www.datadoghq.com/about/leadership/"
+      },
+      {
+        "id": "acq:mortar_data",
+        "label": "Mortar Data",
+        "node_type": "Acquisition",
+        "subtitle": "Ties analytics to data monitoring",
+        "date": "February 2015",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:logmatic",
+        "label": "Logmatic",
+        "node_type": "Acquisition",
+        "subtitle": "Platform-agnostic service for querying and visualizing logs to monitor and troubleshoot online services",
+        "date": "September 2017",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:madumbo",
+        "label": "Madumbo",
+        "node_type": "Acquisition",
+        "subtitle": "AI-based application testing platform",
+        "date": "February 2019",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:undefined_labs",
+        "label": "Undefined Labs",
+        "node_type": "Acquisition",
+        "subtitle": "Testing and observability for developer workflows",
+        "date": "August 2020",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:sqreen",
+        "label": "Sqreen",
+        "node_type": "Acquisition",
+        "subtitle": "Application security platform",
+        "date": "February 2021",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:timber",
+        "label": "Timber",
+        "node_type": "Acquisition",
+        "subtitle": "Vendor agnostic, high-performance data pipeline",
+        "date": "August 2021",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:ozcode",
+        "label": "Ozcode",
+        "node_type": "Acquisition",
+        "subtitle": "Live debugging solution with code-level visibility into production environments",
+        "date": "November 2021",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:hdiv",
+        "label": "HDIV",
+        "node_type": "Acquisition",
+        "subtitle": "Security testing software",
+        "date": "May 2022",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:seekret",
+        "label": "Seekret",
+        "node_type": "Acquisition",
+        "subtitle": "API observability platform",
+        "date": "August 2022",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:coscreen",
+        "label": "CoScreen",
+        "node_type": "Acquisition",
+        "subtitle": "Real-time collaboration",
+        "date": "October 2022",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:cloudcraft",
+        "label": "Cloudcraft",
+        "node_type": "Acquisition",
+        "subtitle": "Infrastructure modeling with dynamic architecture diagram creation",
+        "date": "November 2022",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:codiga",
+        "label": "Codiga",
+        "node_type": "Acquisition",
+        "subtitle": "Provides static code analysis across the development lifecycle",
+        "date": "April 2023",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:actiondesk",
+        "label": "Actiondesk",
+        "node_type": "Acquisition",
+        "subtitle": "Cloud-based spreadsheet application that integrates with live data sources for cross-cloud data access",
+        "date": "November 2023",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:augmend",
+        "label": "Augmend",
+        "node_type": "Acquisition",
+        "subtitle": "AI-powered devops knowledge sharing",
+        "date": "August 2024",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:quickwit",
+        "label": "Quickwit",
+        "node_type": "Acquisition",
+        "subtitle": "Open source, cloud-native search engine for logs",
+        "date": "January 2025",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:metaplane",
+        "label": "Metaplane",
+        "node_type": "Acquisition",
+        "subtitle": "AI-powered data observability",
+        "date": "April 2025",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:eppo",
+        "label": "Eppo",
+        "node_type": "Acquisition",
+        "subtitle": "Experimentation infrastructure with a modern data stack, AI features, and the latest in causal inference literature",
+        "date": "June 2025",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:propolis",
+        "label": "Propolis",
+        "node_type": "Acquisition",
+        "subtitle": "AI-powered QA testing platform",
+        "date": "January 2026",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "acq:adaptive_ml",
+        "label": "Adaptive ML",
+        "node_type": "Acquisition",
+        "subtitle": "Reinforcement Learning Operations platform",
+        "date": "June 2026",
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "partner:amazon_web_services",
+        "label": "Amazon Web Services",
+        "node_type": "Partner",
+        "subtitle": "Cloud / Platform Integration",
+        "date": null,
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "partner:microsoft_azure",
+        "label": "Microsoft Azure",
+        "node_type": "Partner",
+        "subtitle": "Cloud / Platform Integration",
+        "date": null,
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "partner:google_cloud_platform",
+        "label": "Google Cloud Platform",
+        "node_type": "Partner",
+        "subtitle": "Cloud / Platform Integration",
+        "date": null,
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "partner:red_hat_openshift",
+        "label": "Red Hat OpenShift",
+        "node_type": "Partner",
+        "subtitle": "Cloud / Platform Integration",
+        "date": null,
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "partner:vmware",
+        "label": "VMware",
+        "node_type": "Partner",
+        "subtitle": "Cloud / Platform Integration",
+        "date": null,
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      },
+      {
+        "id": "partner:openstack",
+        "label": "OpenStack",
+        "node_type": "Partner",
+        "subtitle": "Cloud / Platform Integration",
+        "date": null,
+        "source_url": "https://en.wikipedia.org/wiki/Datadog"
+      }
+    ],
+    "edges": [
+      {
+        "source": "company:datadog",
+        "target": "founder:olivier_pomel",
+        "relation": "Founded by"
+      },
+      {
+        "source": "company:datadog",
+        "target": "founder:alexis_lequoc",
+        "relation": "Founded by"
+      },
+      {
+        "source": "company:datadog",
+        "target": "investor:index_ventures",
+        "relation": "Backed by"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:mortar_data",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:logmatic",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:madumbo",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:undefined_labs",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:sqreen",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:timber",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:ozcode",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:hdiv",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:seekret",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:coscreen",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:cloudcraft",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:codiga",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:actiondesk",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:augmend",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:quickwit",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:metaplane",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:eppo",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:propolis",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "acq:adaptive_ml",
+        "relation": "Acquired"
+      },
+      {
+        "source": "company:datadog",
+        "target": "partner:amazon_web_services",
+        "relation": "Integrates with"
+      },
+      {
+        "source": "company:datadog",
+        "target": "partner:microsoft_azure",
+        "relation": "Integrates with"
+      },
+      {
+        "source": "company:datadog",
+        "target": "partner:google_cloud_platform",
+        "relation": "Integrates with"
+      },
+      {
+        "source": "company:datadog",
+        "target": "partner:red_hat_openshift",
+        "relation": "Integrates with"
+      },
+      {
+        "source": "company:datadog",
+        "target": "partner:vmware",
+        "relation": "Integrates with"
+      },
+      {
+        "source": "company:datadog",
+        "target": "partner:openstack",
+        "relation": "Integrates with"
+      }
+    ]
+  },
+  "sec_filings": [
+    {
+      "id": 1,
+      "form": "10-Q",
+      "filing_date": "2026-11-04",
+      "report_date": "2026-09-30",
+      "accession_number": "0001628280-26-070292",
+      "primary_document": "ddog-20260930.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm"
+    },
+    {
+      "id": 2,
+      "form": "8-K",
+      "filing_date": "2026-11-04",
+      "report_date": "2026-11-04",
+      "accession_number": "0001628280-26-069792",
+      "primary_document": "ddog-20261104.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026069792/ddog-20261104.htm"
+    },
+    {
+      "id": 3,
+      "form": "10-Q",
+      "filing_date": "2026-08-06",
+      "report_date": "2026-06-30",
+      "accession_number": "0001628280-26-054458",
+      "primary_document": "ddog-20260630.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026054458/ddog-20260630.htm"
+    },
+    {
+      "id": 4,
+      "form": "8-K",
+      "filing_date": "2026-08-06",
+      "report_date": "2026-08-06",
+      "accession_number": "0001628280-26-053829",
+      "primary_document": "ddog-20260806.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026053829/ddog-20260806.htm"
+    },
+    {
+      "id": 5,
+      "form": "8-K",
+      "filing_date": "2026-06-16",
+      "report_date": "2026-06-15",
+      "accession_number": "0001628280-26-043590",
+      "primary_document": "ddog-20260615.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026043590/ddog-20260615.htm"
+    },
+    {
+      "id": 6,
+      "form": "10-Q",
+      "filing_date": "2026-05-07",
+      "report_date": "2026-03-31",
+      "accession_number": "0001628280-26-032328",
+      "primary_document": "ddog-20260331.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026032328/ddog-20260331.htm"
+    },
+    {
+      "id": 7,
+      "form": "8-K",
+      "filing_date": "2026-05-07",
+      "report_date": "2026-05-07",
+      "accession_number": "0001628280-26-031677",
+      "primary_document": "ddog-20260507.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026031677/ddog-20260507.htm"
+    },
+    {
+      "id": 8,
+      "form": "DEF 14A",
+      "filing_date": "2026-04-29",
+      "report_date": "2026-06-15",
+      "accession_number": "0001628280-26-028118",
+      "primary_document": "ddog-20260429.htm",
+      "description": "DEF 14A",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/ddog-20260429.htm"
+    },
+    {
+      "id": 9,
+      "form": "8-K",
+      "filing_date": "2026-04-22",
+      "report_date": "2026-04-21",
+      "accession_number": "0001193125-26-168261",
+      "primary_document": "d81305d8k.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000119312526168261/d81305d8k.htm"
+    },
+    {
+      "id": 10,
+      "form": "8-K",
+      "filing_date": "2026-03-02",
+      "report_date": "2026-02-26",
+      "accession_number": "0001628280-26-013236",
+      "primary_document": "ddog-20260226.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026013236/ddog-20260226.htm"
+    },
+    {
+      "id": 11,
+      "form": "DEF 14A",
+      "filing_date": "2026-02-27",
+      "report_date": "2026-04-21",
+      "accession_number": "0001193125-26-079146",
+      "primary_document": "d700416ddef14a.htm",
+      "description": "DEF 14A",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000119312526079146/d700416ddef14a.htm"
+    },
+    {
+      "id": 12,
+      "form": "10-K",
+      "filing_date": "2026-02-18",
+      "report_date": "2025-12-31",
+      "accession_number": "0001628280-26-008819",
+      "primary_document": "ddog-20251231.htm",
+      "description": "10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+    },
+    {
+      "id": 13,
+      "form": "8-K",
+      "filing_date": "2026-02-10",
+      "report_date": "2026-02-10",
+      "accession_number": "0001628280-26-006645",
+      "primary_document": "ddog-20260210.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026006645/ddog-20260210.htm"
+    },
+    {
+      "id": 14,
+      "form": "10-Q",
+      "filing_date": "2025-11-07",
+      "report_date": "2025-09-30",
+      "accession_number": "0001561550-25-000313",
+      "primary_document": "ddog-20250930.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000313/ddog-20250930.htm"
+    },
+    {
+      "id": 15,
+      "form": "8-K",
+      "filing_date": "2025-11-06",
+      "report_date": "2025-11-06",
+      "accession_number": "0001561550-25-000310",
+      "primary_document": "ddog-20251106.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000310/ddog-20251106.htm"
+    },
+    {
+      "id": 16,
+      "form": "8-K",
+      "filing_date": "2025-09-11",
+      "report_date": "2025-09-11",
+      "accession_number": "0001561550-25-000272",
+      "primary_document": "ddog-20250911.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000272/ddog-20250911.htm"
+    },
+    {
+      "id": 17,
+      "form": "10-Q",
+      "filing_date": "2025-08-08",
+      "report_date": "2025-06-30",
+      "accession_number": "0001561550-25-000220",
+      "primary_document": "ddog-20250630.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000220/ddog-20250630.htm"
+    },
+    {
+      "id": 18,
+      "form": "8-K",
+      "filing_date": "2025-08-07",
+      "report_date": "2025-08-07",
+      "accession_number": "0001561550-25-000216",
+      "primary_document": "ddog-20250807.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000216/ddog-20250807.htm"
+    },
+    {
+      "id": 19,
+      "form": "8-K",
+      "filing_date": "2025-06-05",
+      "report_date": "2025-06-03",
+      "accession_number": "0001561550-25-000162",
+      "primary_document": "ddog-20250603.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000162/ddog-20250603.htm"
+    },
+    {
+      "id": 20,
+      "form": "10-Q",
+      "filing_date": "2025-05-07",
+      "report_date": "2025-03-31",
+      "accession_number": "0001561550-25-000123",
+      "primary_document": "ddog-20250331.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000123/ddog-20250331.htm"
+    },
+    {
+      "id": 21,
+      "form": "8-K",
+      "filing_date": "2025-05-06",
+      "report_date": "2025-05-06",
+      "accession_number": "0001561550-25-000118",
+      "primary_document": "ddog-20250506.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000118/ddog-20250506.htm"
+    },
+    {
+      "id": 22,
+      "form": "DEF 14A",
+      "filing_date": "2025-04-18",
+      "report_date": "2025-06-03",
+      "accession_number": "0001561550-25-000108",
+      "primary_document": "ddog-20250418.htm",
+      "description": "DEF 14A",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000108/ddog-20250418.htm"
+    },
+    {
+      "id": 23,
+      "form": "10-K",
+      "filing_date": "2025-02-20",
+      "report_date": "2024-12-31",
+      "accession_number": "0001561550-25-000025",
+      "primary_document": "ddog-20241231.htm",
+      "description": "10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000025/ddog-20241231.htm"
+    },
+    {
+      "id": 24,
+      "form": "8-K",
+      "filing_date": "2025-02-13",
+      "report_date": "2025-02-13",
+      "accession_number": "0001561550-25-000017",
+      "primary_document": "ddog-20250213.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000017/ddog-20250213.htm"
+    },
+    {
+      "id": 25,
+      "form": "8-K",
+      "filing_date": "2024-12-23",
+      "report_date": "2024-12-22",
+      "accession_number": "0001561550-24-000240",
+      "primary_document": "ddog-20241222.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000240/ddog-20241222.htm"
+    },
+    {
+      "id": 26,
+      "form": "8-K",
+      "filing_date": "2024-12-12",
+      "report_date": "2024-12-09",
+      "accession_number": "0001193125-24-277122",
+      "primary_document": "d853741d8k.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000119312524277122/d853741d8k.htm"
+    },
+    {
+      "id": 27,
+      "form": "10-Q",
+      "filing_date": "2024-11-08",
+      "report_date": "2024-09-30",
+      "accession_number": "0001561550-24-000175",
+      "primary_document": "ddog-20240930.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000175/ddog-20240930.htm"
+    },
+    {
+      "id": 28,
+      "form": "8-K",
+      "filing_date": "2024-11-07",
+      "report_date": "2024-11-07",
+      "accession_number": "0001561550-24-000171",
+      "primary_document": "ddog-20241107.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000171/ddog-20241107.htm"
+    },
+    {
+      "id": 29,
+      "form": "10-Q",
+      "filing_date": "2024-08-09",
+      "report_date": "2024-06-30",
+      "accession_number": "0001561550-24-000112",
+      "primary_document": "ddog-20240630.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000112/ddog-20240630.htm"
+    },
+    {
+      "id": 30,
+      "form": "8-K",
+      "filing_date": "2024-08-08",
+      "report_date": "2024-08-08",
+      "accession_number": "0001561550-24-000109",
+      "primary_document": "ddog-20240808.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000109/ddog-20240808.htm"
+    },
+    {
+      "id": 31,
+      "form": "8-K",
+      "filing_date": "2024-06-06",
+      "report_date": "2024-06-05",
+      "accession_number": "0001561550-24-000071",
+      "primary_document": "ddog-20240605.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000071/ddog-20240605.htm"
+    },
+    {
+      "id": 32,
+      "form": "10-Q",
+      "filing_date": "2024-05-08",
+      "report_date": "2024-03-31",
+      "accession_number": "0001561550-24-000051",
+      "primary_document": "ddog-20240331.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000051/ddog-20240331.htm"
+    },
+    {
+      "id": 33,
+      "form": "8-K",
+      "filing_date": "2024-05-07",
+      "report_date": "2024-05-07",
+      "accession_number": "0001561550-24-000048",
+      "primary_document": "ddog-20240507.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000048/ddog-20240507.htm"
+    },
+    {
+      "id": 34,
+      "form": "DEF 14A",
+      "filing_date": "2024-04-19",
+      "report_date": "2024-06-05",
+      "accession_number": "0001561550-24-000042",
+      "primary_document": "ddog-20240418.htm",
+      "description": "DEF 14A",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000042/ddog-20240418.htm"
+    },
+    {
+      "id": 35,
+      "form": "10-K",
+      "filing_date": "2024-02-23",
+      "report_date": "2023-12-31",
+      "accession_number": "0001561550-24-000009",
+      "primary_document": "ddog-20231231.htm",
+      "description": "10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000009/ddog-20231231.htm"
+    },
+    {
+      "id": 36,
+      "form": "8-K",
+      "filing_date": "2024-02-13",
+      "report_date": "2024-02-13",
+      "accession_number": "0001561550-24-000004",
+      "primary_document": "ddog-20240213.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000004/ddog-20240213.htm"
+    },
+    {
+      "id": 37,
+      "form": "10-Q",
+      "filing_date": "2023-11-07",
+      "report_date": "2023-09-30",
+      "accession_number": "0001561550-23-000055",
+      "primary_document": "ddog-20230930.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000055/ddog-20230930.htm"
+    },
+    {
+      "id": 38,
+      "form": "8-K",
+      "filing_date": "2023-11-07",
+      "report_date": "2023-11-07",
+      "accession_number": "0001561550-23-000053",
+      "primary_document": "ddog-20231107.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000053/ddog-20231107.htm"
+    },
+    {
+      "id": 39,
+      "form": "10-Q",
+      "filing_date": "2023-08-09",
+      "report_date": "2023-06-30",
+      "accession_number": "0001561550-23-000039",
+      "primary_document": "ddog-20230630.htm",
+      "description": "10-Q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000039/ddog-20230630.htm"
+    },
+    {
+      "id": 40,
+      "form": "8-K",
+      "filing_date": "2023-08-08",
+      "report_date": "2023-08-08",
+      "accession_number": "0001561550-23-000035",
+      "primary_document": "ddog-20230808.htm",
+      "description": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000035/ddog-20230808.htm"
+    }
+  ],
+  "insights": [
+    {
+      "id": "ins-leadership-dual",
+      "title": "Founder-Led Executive & Board Continuity",
+      "takeaway": "Datadog retains 2 co-founders (Olivier Pomel as CEO and Alexis L\u00ea-Qu\u00f4c as CTO) serving across both the 10-member executive team and the 11-seat Board of Directors (19 unique leaders total).",
+      "category": "Leadership",
+      "grounded_sources": 2,
+      "sources": [
+        "Official Leadership Page",
+        "Wikipedia"
+      ],
+      "engine": "rules"
+    },
+    {
+      "id": "ins-pedigree",
+      "title": "Enterprise SaaS & Cloud Pedigree",
+      "takeaway": "Grounded bio extraction across 19 leaders highlights recurring prior experience at IBM (2), IBM Research (2), McKinsey (2), Salesforce (2), blending cloud infrastructure, security, and enterprise GTM expertise.",
+      "category": "Talent Pedigree",
+      "grounded_sources": 1,
+      "sources": [
+        "Official Leadership Page"
+      ],
+      "engine": "rules"
+    },
+    {
+      "id": "ins-acquisitions",
+      "title": "M&A Expansion Into AI & Observability",
+      "takeaway": "Wikipedia tracks 19 strategic acquisitions spanning logs, security, CI/CD, data observability, and AI operations \u2014 most recently Adaptive ML (June 2026).",
+      "category": "Strategy & M&A",
+      "grounded_sources": 1,
+      "sources": [
+        "Wikipedia"
+      ],
+      "engine": "rules"
+    },
+    {
+      "id": "ins-global-footprint",
+      "title": "Global Engineering & GTM Footprint",
+      "takeaway": "Datadog operates 35 verified global offices across 4 regions (Asia/Pacific, Europe/Middle East, Latin America, North America), anchored by its New York Global HQ and Paris European HQ.",
+      "category": "Global Footprint",
+      "grounded_sources": 2,
+      "sources": [
+        "Official Contact Page",
+        "Wikipedia"
+      ],
+      "engine": "rules"
+    },
+    {
+      "id": "ins-sec-cadence",
+      "title": "Active SEC Reporting Cadence",
+      "takeaway": "SEC EDGAR (CIK 0001561550) logs 40 recent 10-K/10-Q/8-K/DEF 14A filings, including Form 10-Q filed 2026-11-04 and Form 10-K filed 2026-02-18.",
+      "category": "Regulatory",
+      "grounded_sources": 1,
+      "sources": [
+        "SEC EDGAR Submissions API"
+      ],
+      "engine": "rules"
+    },
+    {
+      "id": "ins-provenance",
+      "title": "LinkedIn & Provenance Completeness",
+      "takeaway": "17 of 19 leaders (89%) expose official LinkedIn URLs on Datadog's site; 2 unlinked profiles are explicitly flagged in the 3-item data quality audit rather than guessed.",
+      "category": "Data Governance",
+      "grounded_sources": 2,
+      "sources": [
+        "Official Leadership Page",
+        "Pipeline Audit"
+      ],
+      "engine": "rules"
+    }
+  ],
+  "data_quality": {
+    "last_refreshed": "2026-12-10T05:54:25.458521+00:00",
+    "enrichment_engine": "rules",
+    "total_executives": 19,
+    "linkedin_coverage": 17,
+    "issues": [
+      {
+        "entity_type": "executive",
+        "entity_name": "David Galloreese",
+        "field": "linkedin_url",
+        "issue": "Not publicly listed on official leadership page (not guessed)",
+        "severity": "info",
+        "source_url": "https://www.datadoghq.com/about/leadership/"
+      },
+      {
+        "entity_type": "executive",
+        "entity_name": "Dominic Phillips",
+        "field": "linkedin_url",
+        "issue": "Not publicly listed on official leadership page (not guessed)",
+        "severity": "info",
+        "source_url": "https://www.datadoghq.com/about/leadership/"
+      },
+      {
+        "entity_type": "executive",
+        "entity_name": "Julie Richardson",
+        "field": "education",
+        "issue": "Education not stated in official biography",
+        "severity": "info",
+        "source_url": "https://www.datadoghq.com/about/leadership/"
+      }
+    ]
+  },
+  "leadership_changes": {
+    "checked_at": "2026-12-10T05:54:25.516577+00:00",
+    "is_initial_snapshot": true,
+    "has_changes": false,
+    "added": [],
+    "removed": [],
+    "title_changed": [],
+    "total_current": 19,
+    "total_previous": 0
+  },
+  "fetch_manifest": [
+    {
+      "source": "robots",
+      "url": "https://www.datadoghq.com/robots.txt",
+      "status": 200,
+      "bytes": 525,
+      "latency_s": 2.17,
+      "sha256": "31eeea994b43f6d7f90690150759601a19c7a76f19827a51b18c89c6cbb1076b",
+      "saved_as": "data/raw/robots_20261210T055332Z.txt",
+      "fetched_at": "2026-12-10T05:53:32.116447+00:00"
+    },
+    {
+      "source": "leadership",
+      "url": "https://www.datadoghq.com/about/leadership/",
+      "status": 200,
+      "bytes": 253659,
+      "latency_s": 1.44,
+      "sha256": "9567624c218efe9bc75e64c9f60061d8080f196629d0913a22e2f1a2105c4252",
+      "saved_as": "data/raw/leadership_20261210T055334Z.html",
+      "fetched_at": "2026-12-10T05:53:34.360508+00:00"
+    },
+    {
+      "source": "offices",
+      "url": "https://www.datadoghq.com/about/contact/",
+      "status": 200,
+      "bytes": 173761,
+      "latency_s": 4.56,
+      "sha256": "cb27f823bedfe1ea7d31d8331a06cb224d03c75d349514dbe96f101b5d8c89c9",
+      "saved_as": "data/raw/offices_20261210T055339Z.html",
+      "fetched_at": "2026-12-10T05:53:39.726052+00:00"
+    },
+    {
+      "source": "newsroom",
+      "url": "https://www.datadoghq.com/newsroom/press-releases/",
+      "status": 200,
+      "bytes": 330668,
+      "latency_s": 1.04,
+      "sha256": "60d0f714e0a0caf5e151361fdba194db686980f054519e83991092efb482843f",
+      "saved_as": "data/raw/newsroom_20261210T055341Z.html",
+      "fetched_at": "2026-12-10T05:53:41.567413+00:00"
+    },
+    {
+      "source": "wikipedia_summary",
+      "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Datadog",
+      "status": 200,
+      "bytes": 2200,
+      "latency_s": 0.92,
+      "sha256": "e16f1dce3d126d5bf99aeef44ba12b4c5acebe90bbeec1bd4083df6e2d62f0f1",
+      "saved_as": "data/raw/wikipedia_summary_20261210T055343Z.json",
+      "fetched_at": "2026-12-10T05:53:43.285936+00:00"
+    },
+    {
+      "source": "wikipedia_wikitext",
+      "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Datadog&prop=wikitext&format=json",
+      "status": 200,
+      "bytes": 25389,
+      "latency_s": 0.36,
+      "sha256": "fdb500853f2d5f2ae327ff874b1d3b2512a912168f7ec77cb5622e9512036e61",
+      "saved_as": "data/raw/wikipedia_wikitext_20261210T055344Z.json",
+      "fetched_at": "2026-12-10T05:53:44.449380+00:00"
+    },
+    {
+      "source": "wikidata",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q16248637&format=json",
+      "status": 200,
+      "bytes": 35988,
+      "latency_s": 1.35,
+      "sha256": "4c3aa4d4c33694b99a71f1ad96e859b22680fb03f404e446ee489d0be7554280",
+      "saved_as": "data/raw/wikidata_20261210T055346Z.json",
+      "fetched_at": "2026-12-10T05:53:46.597126+00:00"
+    },
+    {
+      "source": "sec_submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001561550.json",
+      "status": 200,
+      "bytes": 156844,
+      "latency_s": 2.11,
+      "sha256": "4aeb5e3b62b60c6918dd71c4744d706cb61411d4d7f2b2ceb8a94494624f29dd",
+      "saved_as": "data/raw/sec_submissions_20261210T055349Z.json",
+      "fetched_at": "2026-12-10T05:53:49.509374+00:00"
+    },
+    {
+      "source": "sec_companyfacts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json",
+      "status": 200,
+      "bytes": 1628725,
+      "latency_s": 1.43,
+      "sha256": "fb081a2414449772b46ce0ff959acb927a0945b160f2b100b567a32b811583d9",
+      "saved_as": "data/raw/sec_companyfacts_20261210T055351Z.json",
+      "fetched_at": "2026-12-10T05:53:51.748185+00:00"
+    }
+  ]
+}

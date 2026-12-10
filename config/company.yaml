@@ -1,0 +1,36 @@
+company:
+  name: "Datadog, Inc."
+  ticker: "DDOG"
+  exchange: "NASDAQ"
+  wikipedia_title: "Datadog"
+  wikidata_id: "Q16248637"
+  sec_cik: "0001561550"
+  founded_year: 2010
+  hq_city: "New York City"
+  website: "https://www.datadoghq.com/"
+
+sources:
+  leadership: "https://www.datadoghq.com/about/leadership/"
+  about: "https://www.datadoghq.com/about/"
+  offices: "https://www.datadoghq.com/about/contact/"
+  newsroom: "https://www.datadoghq.com/newsroom/press-releases/"
+  robots: "https://www.datadoghq.com/robots.txt"
+  wikipedia_summary: "https://en.wikipedia.org/api/rest_v1/page/summary/Datadog"
+  wikipedia_wikitext: "https://en.wikipedia.org/w/api.php?action=parse&page=Datadog&prop=wikitext&format=json"
+  wikidata_entity: "https://www.wikidata.org/w/api.php?action=wbgetentities&ids={qid}&format=json"
+  sec_submissions: "https://data.sec.gov/submissions/CIK{cik}.json"
+  sec_companyfacts: "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
+
+http:
+  user_agent: "StageXAssessment/1.0 (stagx-assessment@example.com)"
+  timeout_seconds: 20
+  delay_seconds: 0.8
+
+enrichment:
+  preferred_provider: "auto"  # "gemini", "anthropic", "rules", or "auto" (LLM if key present, else rules)
+  gemini_model: "gemini-2.5-flash"
+  anthropic_model: "claude-3-5-sonnet-latest"
+
+dashboard:
+  theme: "dark"
+  title: "Datadog (NASDAQ: DDOG) — Company Intelligence Platform"

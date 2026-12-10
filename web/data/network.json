@@ -1,0 +1,378 @@
+{
+  "nodes": [
+    {
+      "id": "company:datadog",
+      "label": "Datadog, Inc.",
+      "node_type": "Company",
+      "subtitle": "NASDAQ: DDOG",
+      "date": "2010",
+      "source_url": "https://www.datadoghq.com/"
+    },
+    {
+      "id": "founder:olivier_pomel",
+      "label": "Olivier Pomel",
+      "node_type": "Founder",
+      "subtitle": "CEO & CO-FOUNDER",
+      "date": "2010",
+      "source_url": "https://www.datadoghq.com/about/leadership/"
+    },
+    {
+      "id": "founder:alexis_lequoc",
+      "label": "Alexis L\u00ea-Qu\u00f4c",
+      "node_type": "Founder",
+      "subtitle": "CTO & CO-FOUNDER",
+      "date": "2010",
+      "source_url": "https://www.datadoghq.com/about/leadership/"
+    },
+    {
+      "id": "investor:index_ventures",
+      "label": "Index Ventures",
+      "node_type": "Investor",
+      "subtitle": "Venture Investor (Board: Shardul Shah)",
+      "date": null,
+      "source_url": "https://www.datadoghq.com/about/leadership/"
+    },
+    {
+      "id": "acq:mortar_data",
+      "label": "Mortar Data",
+      "node_type": "Acquisition",
+      "subtitle": "Ties analytics to data monitoring",
+      "date": "February 2015",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:logmatic",
+      "label": "Logmatic",
+      "node_type": "Acquisition",
+      "subtitle": "Platform-agnostic service for querying and visualizing logs to monitor and troubleshoot online services",
+      "date": "September 2017",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:madumbo",
+      "label": "Madumbo",
+      "node_type": "Acquisition",
+      "subtitle": "AI-based application testing platform",
+      "date": "February 2019",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:undefined_labs",
+      "label": "Undefined Labs",
+      "node_type": "Acquisition",
+      "subtitle": "Testing and observability for developer workflows",
+      "date": "August 2020",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:sqreen",
+      "label": "Sqreen",
+      "node_type": "Acquisition",
+      "subtitle": "Application security platform",
+      "date": "February 2021",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:timber",
+      "label": "Timber",
+      "node_type": "Acquisition",
+      "subtitle": "Vendor agnostic, high-performance data pipeline",
+      "date": "August 2021",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:ozcode",
+      "label": "Ozcode",
+      "node_type": "Acquisition",
+      "subtitle": "Live debugging solution with code-level visibility into production environments",
+      "date": "November 2021",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:hdiv",
+      "label": "HDIV",
+      "node_type": "Acquisition",
+      "subtitle": "Security testing software",
+      "date": "May 2022",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:seekret",
+      "label": "Seekret",
+      "node_type": "Acquisition",
+      "subtitle": "API observability platform",
+      "date": "August 2022",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:coscreen",
+      "label": "CoScreen",
+      "node_type": "Acquisition",
+      "subtitle": "Real-time collaboration",
+      "date": "October 2022",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:cloudcraft",
+      "label": "Cloudcraft",
+      "node_type": "Acquisition",
+      "subtitle": "Infrastructure modeling with dynamic architecture diagram creation",
+      "date": "November 2022",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:codiga",
+      "label": "Codiga",
+      "node_type": "Acquisition",
+      "subtitle": "Provides static code analysis across the development lifecycle",
+      "date": "April 2023",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:actiondesk",
+      "label": "Actiondesk",
+      "node_type": "Acquisition",
+      "subtitle": "Cloud-based spreadsheet application that integrates with live data sources for cross-cloud data access",
+      "date": "November 2023",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:augmend",
+      "label": "Augmend",
+      "node_type": "Acquisition",
+      "subtitle": "AI-powered devops knowledge sharing",
+      "date": "August 2024",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:quickwit",
+      "label": "Quickwit",
+      "node_type": "Acquisition",
+      "subtitle": "Open source, cloud-native search engine for logs",
+      "date": "January 2025",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:metaplane",
+      "label": "Metaplane",
+      "node_type": "Acquisition",
+      "subtitle": "AI-powered data observability",
+      "date": "April 2025",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:eppo",
+      "label": "Eppo",
+      "node_type": "Acquisition",
+      "subtitle": "Experimentation infrastructure with a modern data stack, AI features, and the latest in causal inference literature",
+      "date": "June 2025",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:propolis",
+      "label": "Propolis",
+      "node_type": "Acquisition",
+      "subtitle": "AI-powered QA testing platform",
+      "date": "January 2026",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "acq:adaptive_ml",
+      "label": "Adaptive ML",
+      "node_type": "Acquisition",
+      "subtitle": "Reinforcement Learning Operations platform",
+      "date": "June 2026",
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "partner:amazon_web_services",
+      "label": "Amazon Web Services",
+      "node_type": "Partner",
+      "subtitle": "Cloud / Platform Integration",
+      "date": null,
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "partner:microsoft_azure",
+      "label": "Microsoft Azure",
+      "node_type": "Partner",
+      "subtitle": "Cloud / Platform Integration",
+      "date": null,
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "partner:google_cloud_platform",
+      "label": "Google Cloud Platform",
+      "node_type": "Partner",
+      "subtitle": "Cloud / Platform Integration",
+      "date": null,
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "partner:red_hat_openshift",
+      "label": "Red Hat OpenShift",
+      "node_type": "Partner",
+      "subtitle": "Cloud / Platform Integration",
+      "date": null,
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "partner:vmware",
+      "label": "VMware",
+      "node_type": "Partner",
+      "subtitle": "Cloud / Platform Integration",
+      "date": null,
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    },
+    {
+      "id": "partner:openstack",
+      "label": "OpenStack",
+      "node_type": "Partner",
+      "subtitle": "Cloud / Platform Integration",
+      "date": null,
+      "source_url": "https://en.wikipedia.org/wiki/Datadog"
+    }
+  ],
+  "edges": [
+    {
+      "source": "company:datadog",
+      "target": "founder:olivier_pomel",
+      "relation": "Founded by"
+    },
+    {
+      "source": "company:datadog",
+      "target": "founder:alexis_lequoc",
+      "relation": "Founded by"
+    },
+    {
+      "source": "company:datadog",
+      "target": "investor:index_ventures",
+      "relation": "Backed by"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:mortar_data",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:logmatic",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:madumbo",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:undefined_labs",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:sqreen",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:timber",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:ozcode",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:hdiv",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:seekret",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:coscreen",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:cloudcraft",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:codiga",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:actiondesk",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:augmend",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:quickwit",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:metaplane",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:eppo",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:propolis",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "acq:adaptive_ml",
+      "relation": "Acquired"
+    },
+    {
+      "source": "company:datadog",
+      "target": "partner:amazon_web_services",
+      "relation": "Integrates with"
+    },
+    {
+      "source": "company:datadog",
+      "target": "partner:microsoft_azure",
+      "relation": "Integrates with"
+    },
+    {
+      "source": "company:datadog",
+      "target": "partner:google_cloud_platform",
+      "relation": "Integrates with"
+    },
+    {
+      "source": "company:datadog",
+      "target": "partner:red_hat_openshift",
+      "relation": "Integrates with"
+    },
+    {
+      "source": "company:datadog",
+      "target": "partner:vmware",
+      "relation": "Integrates with"
+    },
+    {
+      "source": "company:datadog",
+      "target": "partner:openstack",
+      "relation": "Integrates with"
+    }
+  ]
+}

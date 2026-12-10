@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datadog (NASDAQ: DDOG) — Scraping & Company Intelligence Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">DD</div>
+        <div>
+          <div class="brand-title">
+            <span id="company-name">Datadog, Inc.</span>
+            <span class="badge badge-purple" id="company-ticker">NASDAQ: DDOG</span>
+            <span class="badge badge-mono" id="company-cik">CIK 0001561550</span>
+          </div>
+          <p class="brand-subtitle">Automated Company Intelligence &amp; Scraping Observability Platform</p>
+        </div>
+      </div>
+
+      <div class="topbar-meta">
+        <span class="status-pill" id="engine-pill" title="Enrichment engine used for committed data">Engine: --</span>
+        <button class="status-pill status-clickable" id="changes-pill" type="button" title="View leadership diff status">
+          Changes: --
+        </button>
+        <span class="status-pill status-mono" id="refreshed-pill">Refreshed: --</span>
+      </div>
+    </div>
+
+    <nav class="subnav" aria-label="Dashboard Sections">
+      <div class="container subnav-inner">
+        <a href="#kpis">KPIs</a>
+        <a href="#automation">Scraping &amp; Automation</a>
+        <a href="#ceo-hero">CEO Hero</a>
+        <a href="#leadership">Leadership Grid</a>
+        <a href="#org-tree">Org Hierarchy</a>
+        <a href="#analytics">Charts</a>
+        <a href="#network">Network Graph</a>
+        <a href="#offices">Global Offices</a>
+        <a href="#sec-filings">SEC Filings</a>
+        <a href="#ai-insights">AI Insights</a>
+        <a href="#data-quality">Data Quality</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <!-- Overview Banner -->
+    <section class="intro-banner" id="kpis">
+      <div class="intro-text">
+        <h1>Company Intelligence &amp; Pipeline Telemetry</h1>
+        <p id="company-description">Loading company profile...</p>
+      </div>
+      <div class="intro-actions">
+        <a id="official-site-link" href="https://www.datadoghq.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Official Site</a>
+        <a href="https://www.datadoghq.com/about/leadership/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Leadership Source</a>
+      </div>
+    </section>
+
+    <!-- KPI Grid -->
+    <section class="kpi-grid" id="kpi-grid" aria-label="Key Performance Indicators"></section>
+
+    <!-- Scraping & Automation Control Center -->
+    <section class="panel" id="automation">
+      <div class="panel-header">
+        <div>
+          <h2>Scraping &amp; Automation Pipeline</h2>
+          <p class="panel-sub">Live fetch manifest, SHA-256 raw snapshots, scheduled GitHub Action, and leadership change detector</p>
+        </div>
+        <div class="panel-badges">
+          <span class="badge badge-green" id="manifest-health-badge">All Sources 200 OK</span>
+          <span class="badge badge-mono">Cron: 0 6 * * * UTC</span>
+        </div>
+      </div>
+
+      <div class="automation-flow">
+        <div class="flow-step">
+          <span class="flow-num">01</span>
+          <div>
+            <strong>Config-Driven Scrape</strong>
+            <small>config/company.yaml &rarr; fetch_sources.py</small>
+          </div>
+        </div>
+        <span class="flow-arrow">&rarr;</span>
+        <div class="flow-step">
+          <span class="flow-num">02</span>
+          <div>
+            <strong>HTML &amp; API Parsers</strong>
+            <small>BS4 + Wikipedia + Wikidata + EDGAR</small>
+          </div>
+        </div>
+        <span class="flow-arrow">&rarr;</span>
+        <div class="flow-step">
+          <span class="flow-num">03</span>
+          <div>
+            <strong>Grounded Enrichment</strong>
+            <small>LLM / Rules + Substring Check</small>
+          </div>
+        </div>
+        <span class="flow-arrow">&rarr;</span>
+        <div class="flow-step">
+          <span class="flow-num">04</span>
+          <div>
+            <strong>Diff &amp; Validate</strong>
+            <small>Pydantic v2 + diff_leadership.py</small>
+          </div>
+        </div>
+        <span class="flow-arrow">&rarr;</span>
+        <div class="flow-step">
+          <span class="flow-num">05</span>
+          <div>
+            <strong>SQLite &amp; Static Export</strong>
+            <small>company_intel.db + web/data/*.json</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-split">
+        <div class="table-wrap">
+          <h3 class="subhead">Raw Fetch Manifest (<span id="manifest-count">0</span> Endpoints)</h3>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Source</th>
+                <th>Status</th>
+                <th>Size</th>
+                <th>Latency</th>
+                <th>SHA-256</th>
+                <th>Snapshot</th>
+              </tr>
+            </thead>
+            <tbody id="manifest-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="automation-side">
+          <div class="mini-card">
+            <h3 class="subhead">Leadership Change Monitor</h3>
+            <div id="diff-summary" class="diff-box">Loading change status...</div>
+          </div>
+          <div class="mini-card">
+            <h3 class="subhead">Low-Code Digest Automation (n8n / Zapier)</h3>
+            <p class="muted-sm">
+              Daily GitHub Actions (<code>refresh-data.yml</code>) commits refreshed JSON exports. An n8n/Zapier webhook watches
+              <code>leadership_changes.json</code> and <code>sec_filings.json</code> to dispatch Slack/email digests when executives join/leave or a new 10-K/10-Q/8-K lands.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CEO Hero -->
+    <section class="panel ceo-hero" id="ceo-hero"></section>
+
+    <!-- Leadership Grid -->
+    <section class="panel" id="leadership">
+      <div class="panel-header">
+        <div>
+          <h2>Leadership &amp; Board Directory</h2>
+          <p class="panel-sub">Deduplicated across Executive Leadership and Board of Directors; LinkedIn URLs shown strictly as published</p>
+        </div>
+        <div class="results-counter" id="exec-count-label">0 leaders</div>
+      </div>
+
+      <div class="controls-bar">
+        <input type="search" id="exec-search" class="search-input" placeholder="Search name, title, prior company, education..." aria-label="Search leadership" />
+        <div class="chip-group" id="role-chips">
+          <button class="chip active" data-role="All" type="button">All</button>
+          <button class="chip" data-role="Founder" type="button">Founders</button>
+          <button class="chip" data-role="C-Suite" type="button">C-Suite</button>
+          <button class="chip" data-role="Board" type="button">Board</button>
+        </div>
+        <select id="dept-filter" class="select-input" aria-label="Filter by department">
+          <option value="All">All Departments</option>
+        </select>
+        <select id="exec-sort" class="select-input" aria-label="Sort leaders">
+          <option value="default">Sort: Hierarchy</option>
+          <option value="name">Sort: Name (A-Z)</option>
+          <option value="companies">Sort: Prior Companies</option>
+        </select>
+      </div>
+
+      <div class="exec-grid" id="exec-grid"></div>
+    </section>
+
+    <!-- Org Hierarchy -->
+    <section class="panel" id="org-tree">
+      <div class="panel-header">
+        <div>
+          <h2>Organization Hierarchy</h2>
+          <p class="panel-sub">Collapsible reporting &amp; governance structure (click a group to toggle, or a member for details)</p>
+        </div>
+      </div>
+      <div class="org-container" id="org-container"></div>
+    </section>
+
+    <!-- Analytics Charts -->
+    <section class="panel" id="analytics">
+      <div class="panel-header">
+        <div>
+          <h2>Leadership &amp; Pedigree Analytics</h2>
+          <p class="panel-sub">Grounded breakdowns extracted from official biographies and governance sections</p>
+        </div>
+      </div>
+      <div class="charts-grid">
+        <div class="chart-card">
+          <h3>Department Distribution</h3>
+          <div class="chart-box"><canvas id="chart-departments"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>Top Prior-Company Pedigree</h3>
+          <div class="chart-box"><canvas id="chart-companies"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>Education &amp; Degrees</h3>
+          <div class="chart-box"><canvas id="chart-education"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <h3>Role Mix &amp; LinkedIn Coverage</h3>
+          <div class="chart-box"><canvas id="chart-roles"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Network Graph -->
+    <section class="panel" id="network">
+      <div class="panel-header">
+        <div>
+          <h2>Company Ecosystem &amp; M&amp;A Network</h2>
+          <p class="panel-sub">Founders, Venture Investors, 19 Acquisitions, and Cloud Integrations — drag nodes or filter by type</p>
+        </div>
+        <div class="chip-group" id="network-chips">
+          <button class="chip active" data-ntype="All" type="button">All</button>
+          <button class="chip" data-ntype="Founder" type="button">Founders</button>
+          <button class="chip" data-ntype="Investor" type="button">Investors</button>
+          <button class="chip" data-ntype="Acquisition" type="button">Acquisitions</button>
+          <button class="chip" data-ntype="Partner" type="button">Partners</button>
+        </div>
+      </div>
+      <div class="network-wrap">
+        <svg id="network-svg" role="img" aria-label="Datadog ecosystem network graph"></svg>
+        <div id="network-tooltip" class="network-tooltip hidden"></div>
+      </div>
+    </section>
+
+    <!-- Global Offices Map -->
+    <section class="panel" id="offices">
+      <div class="panel-header">
+        <div>
+          <h2>Global Offices Footprint</h2>
+          <p class="panel-sub">Verified office addresses from Datadog Contact page across North America, LATAM, EMEA, and APAC</p>
+        </div>
+        <div class="chip-group" id="region-chips">
+          <button class="chip active" data-region="All" type="button">All Regions</button>
+        </div>
+      </div>
+      <div class="offices-layout">
+        <div id="offices-map" class="offices-map"></div>
+        <div class="offices-list" id="offices-list"></div>
+      </div>
+    </section>
+
+    <!-- SEC Filings Timeline -->
+    <section class="panel" id="sec-filings">
+      <div class="panel-header">
+        <div>
+          <h2>SEC EDGAR Filings Timeline</h2>
+          <p class="panel-sub">Recent 10-K, 10-Q, 8-K, and DEF 14A filings fetched from SEC EDGAR Submissions API</p>
+        </div>
+        <div class="chip-group" id="sec-chips">
+          <button class="chip active" data-form="All" type="button">All Forms</button>
+          <button class="chip" data-form="10-K" type="button">10-K</button>
+          <button class="chip" data-form="10-Q" type="button">10-Q</button>
+          <button class="chip" data-form="8-K" type="button">8-K</button>
+          <button class="chip" data-form="DEF 14A" type="button">DEF 14A</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Form</th>
+              <th>Filing Date</th>
+              <th>Report Period</th>
+              <th>Accession Number</th>
+              <th>Document</th>
+            </tr>
+          </thead>
+          <tbody id="sec-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- AI Insights -->
+    <section class="panel" id="ai-insights">
+      <div class="panel-header">
+        <div>
+          <h2>Grounded AI Insights</h2>
+          <p class="panel-sub">Synthesized takeaways with multi-source grounding verification</p>
+        </div>
+      </div>
+      <div class="insights-grid" id="insights-grid"></div>
+    </section>
+
+    <!-- Data Quality & Provenance -->
+    <section class="panel" id="data-quality">
+      <div class="panel-header">
+        <div>
+          <h2>Data Quality &amp; Provenance Audit</h2>
+          <p class="panel-sub">Transparent reporting of missing fields, unguessed LinkedIn links, enrichment engine, and source lineage</p>
+        </div>
+      </div>
+      <div class="dq-summary" id="dq-summary"></div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Severity</th>
+              <th>Entity</th>
+              <th>Field</th>
+              <th>Audit Finding</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody id="dq-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Datadog Company Intelligence Platform &middot; Built from public official filings &amp; disclosures</span>
+      <span>No LinkedIn scraping &middot; Strict source grounding</span>
+    </div>
+  </footer>
+
+  <!-- Executive Detail Modal -->
+  <div id="exec-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="./app.js"></script>
+</body>
+</html>

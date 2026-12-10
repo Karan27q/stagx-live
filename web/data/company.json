@@ -1,0 +1,88 @@
+{
+  "name": "Datadog, Inc.",
+  "ticker": "DDOG",
+  "exchange": "NASDAQ",
+  "sec_cik": "0001561550",
+  "sic": "7372",
+  "sic_description": "Services-Prepackaged Software",
+  "state_of_incorporation": "NV",
+  "founded_year": 2010,
+  "hq_city": "New York City",
+  "website": "https://www.datadoghq.com/",
+  "description": "Datadog, Inc. is an American company that provides an observability service for cloud-scale applications, providing monitoring of servers, databases, tools, and services, through a SaaS-based data analytics platform. Founded and headquartered in New York City, the company is a publicly traded entity on the Nasdaq stock exchange.",
+  "wikidata_id": "Q16248637",
+  "kpis": [
+    {
+      "key": "revenue",
+      "label": "Annual Revenue",
+      "value": "$3.43B",
+      "subtext": "FY Annualized",
+      "source": "SEC EDGAR XBRL (10-K)",
+      "as_of": "2025-12-31"
+    },
+    {
+      "key": "net_income",
+      "label": "Net Income",
+      "value": "$107.7M",
+      "subtext": "GAAP Net Income",
+      "source": "SEC EDGAR XBRL (10-K)",
+      "as_of": "2025-12-31"
+    },
+    {
+      "key": "employees",
+      "label": "Global Employees",
+      "value": "8,100 (2025)",
+      "subtext": "Worldwide headcount",
+      "source": "Wikipedia Infobox (10-K)",
+      "as_of": "2025"
+    },
+    {
+      "key": "ticker",
+      "label": "Public Ticker",
+      "value": "NASDAQ: DDOG",
+      "subtext": "SIC 7372",
+      "source": "SEC EDGAR Submissions",
+      "as_of": "2026-12-10"
+    },
+    {
+      "key": "cik",
+      "label": "SEC CIK",
+      "value": "0001561550",
+      "subtext": "Inc. NV",
+      "source": "SEC EDGAR",
+      "as_of": "2026-12-10"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "value": "2010",
+      "subtext": "New York City",
+      "source": "Wikipedia & Wikidata",
+      "as_of": "2026-12-10"
+    },
+    {
+      "key": "leadership_count",
+      "label": "Leadership & Board",
+      "value": "19",
+      "subtext": "10 Execs / 11 Board",
+      "source": "Official Leadership Page",
+      "as_of": "2026-12-10"
+    },
+    {
+      "key": "offices",
+      "label": "Global Offices",
+      "value": "35",
+      "subtext": "Worldwide locations",
+      "source": "Official Contact Page",
+      "as_of": "2026-12-10"
+    }
+  ],
+  "last_refreshed": "2026-12-10T05:54:25.458521+00:00",
+  "enrichment_engine": "rules",
+  "extra": {
+    "acquisitions_count": 19,
+    "partners_count": 6,
+    "wikidata_inception": "2010-00-00",
+    "wikidata_lei": "549300F6JNO0KRPO1K63"
+  }
+}

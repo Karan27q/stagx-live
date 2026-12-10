@@ -1,0 +1,33 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Environment variables & secrets (GEMINI_API_KEY, etc.)
+.env
+.env.*
+!.env.example
+
+# Netlify local CLI / state
+.netlify/
+
+# Raw scraped HTML/XBRL snapshots (large, regenerated on each --scrape run;
+# processed exports in data/*.json, data/*.csv, database/, and web/data/ stay tracked)
+data/raw/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

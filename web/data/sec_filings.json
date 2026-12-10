@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "form": "10-Q",
+    "filing_date": "2026-11-04",
+    "report_date": "2026-09-30",
+    "accession_number": "0001628280-26-070292",
+    "primary_document": "ddog-20260930.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026070292/ddog-20260930.htm"
+  },
+  {
+    "id": 2,
+    "form": "8-K",
+    "filing_date": "2026-11-04",
+    "report_date": "2026-11-04",
+    "accession_number": "0001628280-26-069792",
+    "primary_document": "ddog-20261104.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026069792/ddog-20261104.htm"
+  },
+  {
+    "id": 3,
+    "form": "10-Q",
+    "filing_date": "2026-08-06",
+    "report_date": "2026-06-30",
+    "accession_number": "0001628280-26-054458",
+    "primary_document": "ddog-20260630.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026054458/ddog-20260630.htm"
+  },
+  {
+    "id": 4,
+    "form": "8-K",
+    "filing_date": "2026-08-06",
+    "report_date": "2026-08-06",
+    "accession_number": "0001628280-26-053829",
+    "primary_document": "ddog-20260806.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026053829/ddog-20260806.htm"
+  },
+  {
+    "id": 5,
+    "form": "8-K",
+    "filing_date": "2026-06-16",
+    "report_date": "2026-06-15",
+    "accession_number": "0001628280-26-043590",
+    "primary_document": "ddog-20260615.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026043590/ddog-20260615.htm"
+  },
+  {
+    "id": 6,
+    "form": "10-Q",
+    "filing_date": "2026-05-07",
+    "report_date": "2026-03-31",
+    "accession_number": "0001628280-26-032328",
+    "primary_document": "ddog-20260331.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026032328/ddog-20260331.htm"
+  },
+  {
+    "id": 7,
+    "form": "8-K",
+    "filing_date": "2026-05-07",
+    "report_date": "2026-05-07",
+    "accession_number": "0001628280-26-031677",
+    "primary_document": "ddog-20260507.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026031677/ddog-20260507.htm"
+  },
+  {
+    "id": 8,
+    "form": "DEF 14A",
+    "filing_date": "2026-04-29",
+    "report_date": "2026-06-15",
+    "accession_number": "0001628280-26-028118",
+    "primary_document": "ddog-20260429.htm",
+    "description": "DEF 14A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026028118/ddog-20260429.htm"
+  },
+  {
+    "id": 9,
+    "form": "8-K",
+    "filing_date": "2026-04-22",
+    "report_date": "2026-04-21",
+    "accession_number": "0001193125-26-168261",
+    "primary_document": "d81305d8k.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000119312526168261/d81305d8k.htm"
+  },
+  {
+    "id": 10,
+    "form": "8-K",
+    "filing_date": "2026-03-02",
+    "report_date": "2026-02-26",
+    "accession_number": "0001628280-26-013236",
+    "primary_document": "ddog-20260226.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026013236/ddog-20260226.htm"
+  },
+  {
+    "id": 11,
+    "form": "DEF 14A",
+    "filing_date": "2026-02-27",
+    "report_date": "2026-04-21",
+    "accession_number": "0001193125-26-079146",
+    "primary_document": "d700416ddef14a.htm",
+    "description": "DEF 14A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000119312526079146/d700416ddef14a.htm"
+  },
+  {
+    "id": 12,
+    "form": "10-K",
+    "filing_date": "2026-02-18",
+    "report_date": "2025-12-31",
+    "accession_number": "0001628280-26-008819",
+    "primary_document": "ddog-20251231.htm",
+    "description": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm"
+  },
+  {
+    "id": 13,
+    "form": "8-K",
+    "filing_date": "2026-02-10",
+    "report_date": "2026-02-10",
+    "accession_number": "0001628280-26-006645",
+    "primary_document": "ddog-20260210.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000162828026006645/ddog-20260210.htm"
+  },
+  {
+    "id": 14,
+    "form": "10-Q",
+    "filing_date": "2025-11-07",
+    "report_date": "2025-09-30",
+    "accession_number": "0001561550-25-000313",
+    "primary_document": "ddog-20250930.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000313/ddog-20250930.htm"
+  },
+  {
+    "id": 15,
+    "form": "8-K",
+    "filing_date": "2025-11-06",
+    "report_date": "2025-11-06",
+    "accession_number": "0001561550-25-000310",
+    "primary_document": "ddog-20251106.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000310/ddog-20251106.htm"
+  },
+  {
+    "id": 16,
+    "form": "8-K",
+    "filing_date": "2025-09-11",
+    "report_date": "2025-09-11",
+    "accession_number": "0001561550-25-000272",
+    "primary_document": "ddog-20250911.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000272/ddog-20250911.htm"
+  },
+  {
+    "id": 17,
+    "form": "10-Q",
+    "filing_date": "2025-08-08",
+    "report_date": "2025-06-30",
+    "accession_number": "0001561550-25-000220",
+    "primary_document": "ddog-20250630.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000220/ddog-20250630.htm"
+  },
+  {
+    "id": 18,
+    "form": "8-K",
+    "filing_date": "2025-08-07",
+    "report_date": "2025-08-07",
+    "accession_number": "0001561550-25-000216",
+    "primary_document": "ddog-20250807.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000216/ddog-20250807.htm"
+  },
+  {
+    "id": 19,
+    "form": "8-K",
+    "filing_date": "2025-06-05",
+    "report_date": "2025-06-03",
+    "accession_number": "0001561550-25-000162",
+    "primary_document": "ddog-20250603.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000162/ddog-20250603.htm"
+  },
+  {
+    "id": 20,
+    "form": "10-Q",
+    "filing_date": "2025-05-07",
+    "report_date": "2025-03-31",
+    "accession_number": "0001561550-25-000123",
+    "primary_document": "ddog-20250331.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000123/ddog-20250331.htm"
+  },
+  {
+    "id": 21,
+    "form": "8-K",
+    "filing_date": "2025-05-06",
+    "report_date": "2025-05-06",
+    "accession_number": "0001561550-25-000118",
+    "primary_document": "ddog-20250506.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000118/ddog-20250506.htm"
+  },
+  {
+    "id": 22,
+    "form": "DEF 14A",
+    "filing_date": "2025-04-18",
+    "report_date": "2025-06-03",
+    "accession_number": "0001561550-25-000108",
+    "primary_document": "ddog-20250418.htm",
+    "description": "DEF 14A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000108/ddog-20250418.htm"
+  },
+  {
+    "id": 23,
+    "form": "10-K",
+    "filing_date": "2025-02-20",
+    "report_date": "2024-12-31",
+    "accession_number": "0001561550-25-000025",
+    "primary_document": "ddog-20241231.htm",
+    "description": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000025/ddog-20241231.htm"
+  },
+  {
+    "id": 24,
+    "form": "8-K",
+    "filing_date": "2025-02-13",
+    "report_date": "2025-02-13",
+    "accession_number": "0001561550-25-000017",
+    "primary_document": "ddog-20250213.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155025000017/ddog-20250213.htm"
+  },
+  {
+    "id": 25,
+    "form": "8-K",
+    "filing_date": "2024-12-23",
+    "report_date": "2024-12-22",
+    "accession_number": "0001561550-24-000240",
+    "primary_document": "ddog-20241222.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000240/ddog-20241222.htm"
+  },
+  {
+    "id": 26,
+    "form": "8-K",
+    "filing_date": "2024-12-12",
+    "report_date": "2024-12-09",
+    "accession_number": "0001193125-24-277122",
+    "primary_document": "d853741d8k.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000119312524277122/d853741d8k.htm"
+  },
+  {
+    "id": 27,
+    "form": "10-Q",
+    "filing_date": "2024-11-08",
+    "report_date": "2024-09-30",
+    "accession_number": "0001561550-24-000175",
+    "primary_document": "ddog-20240930.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000175/ddog-20240930.htm"
+  },
+  {
+    "id": 28,
+    "form": "8-K",
+    "filing_date": "2024-11-07",
+    "report_date": "2024-11-07",
+    "accession_number": "0001561550-24-000171",
+    "primary_document": "ddog-20241107.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000171/ddog-20241107.htm"
+  },
+  {
+    "id": 29,
+    "form": "10-Q",
+    "filing_date": "2024-08-09",
+    "report_date": "2024-06-30",
+    "accession_number": "0001561550-24-000112",
+    "primary_document": "ddog-20240630.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000112/ddog-20240630.htm"
+  },
+  {
+    "id": 30,
+    "form": "8-K",
+    "filing_date": "2024-08-08",
+    "report_date": "2024-08-08",
+    "accession_number": "0001561550-24-000109",
+    "primary_document": "ddog-20240808.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000109/ddog-20240808.htm"
+  },
+  {
+    "id": 31,
+    "form": "8-K",
+    "filing_date": "2024-06-06",
+    "report_date": "2024-06-05",
+    "accession_number": "0001561550-24-000071",
+    "primary_document": "ddog-20240605.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000071/ddog-20240605.htm"
+  },
+  {
+    "id": 32,
+    "form": "10-Q",
+    "filing_date": "2024-05-08",
+    "report_date": "2024-03-31",
+    "accession_number": "0001561550-24-000051",
+    "primary_document": "ddog-20240331.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000051/ddog-20240331.htm"
+  },
+  {
+    "id": 33,
+    "form": "8-K",
+    "filing_date": "2024-05-07",
+    "report_date": "2024-05-07",
+    "accession_number": "0001561550-24-000048",
+    "primary_document": "ddog-20240507.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000048/ddog-20240507.htm"
+  },
+  {
+    "id": 34,
+    "form": "DEF 14A",
+    "filing_date": "2024-04-19",
+    "report_date": "2024-06-05",
+    "accession_number": "0001561550-24-000042",
+    "primary_document": "ddog-20240418.htm",
+    "description": "DEF 14A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000042/ddog-20240418.htm"
+  },
+  {
+    "id": 35,
+    "form": "10-K",
+    "filing_date": "2024-02-23",
+    "report_date": "2023-12-31",
+    "accession_number": "0001561550-24-000009",
+    "primary_document": "ddog-20231231.htm",
+    "description": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000009/ddog-20231231.htm"
+  },
+  {
+    "id": 36,
+    "form": "8-K",
+    "filing_date": "2024-02-13",
+    "report_date": "2024-02-13",
+    "accession_number": "0001561550-24-000004",
+    "primary_document": "ddog-20240213.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155024000004/ddog-20240213.htm"
+  },
+  {
+    "id": 37,
+    "form": "10-Q",
+    "filing_date": "2023-11-07",
+    "report_date": "2023-09-30",
+    "accession_number": "0001561550-23-000055",
+    "primary_document": "ddog-20230930.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000055/ddog-20230930.htm"
+  },
+  {
+    "id": 38,
+    "form": "8-K",
+    "filing_date": "2023-11-07",
+    "report_date": "2023-11-07",
+    "accession_number": "0001561550-23-000053",
+    "primary_document": "ddog-20231107.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000053/ddog-20231107.htm"
+  },
+  {
+    "id": 39,
+    "form": "10-Q",
+    "filing_date": "2023-08-09",
+    "report_date": "2023-06-30",
+    "accession_number": "0001561550-23-000039",
+    "primary_document": "ddog-20230630.htm",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000039/ddog-20230630.htm"
+  },
+  {
+    "id": 40,
+    "form": "8-K",
+    "filing_date": "2023-08-08",
+    "report_date": "2023-08-08",
+    "accession_number": "0001561550-23-000035",
+    "primary_document": "ddog-20230808.htm",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1561550/000156155023000035/ddog-20230808.htm"
+  }
+]
