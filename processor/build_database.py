@@ -114,7 +114,7 @@ def build_network(
     # Investors / VC firms grounded in Board bios
     investor_patterns = [
         ("Index Ventures", "Venture Investor (Board: Shardul Shah)"),
-        ("ICONIQ Growth", "Growth Investor (Board: Matt Jacobson)"),
+        ("ICONIQ", "Growth Investor (Board: Matt Jacobson)"),
     ]
     for inv_name, inv_sub in investor_patterns:
         for e in executives:
@@ -303,6 +303,7 @@ def write_sqlite(
             linkedin_url TEXT,
             summary TEXT,
             prior_companies TEXT,
+            investments TEXT,
             education TEXT,
             career_timeline TEXT,
             tenure_start INTEGER,
@@ -399,9 +400,9 @@ def write_sqlite(
             INSERT INTO executives (
                 id, name, normalized_name, title, role_type, is_founder, is_c_suite,
                 is_board_member, is_ceo, department, photo_url, bio, linkedin_url, summary,
-                prior_companies, education, career_timeline, tenure_start, age, compensation_usd,
+                prior_companies, investments, education, career_timeline, tenure_start, age, compensation_usd,
                 enrichment_engine, source_url, last_verified
-            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
             (
                 e["id"],
@@ -419,6 +420,7 @@ def write_sqlite(
                 e.get("linkedin_url"),
                 e.get("summary", ""),
                 json.dumps(e.get("prior_companies", [])),
+                json.dumps(e.get("investments", [])),
                 json.dumps(e.get("education", [])),
                 json.dumps(e.get("career_timeline", [])),
                 e.get("tenure_start"),
@@ -661,7 +663,7 @@ def build_all(
     exec_fields = [
         "id", "name", "normalized_name", "title", "role_type", "is_founder",
         "is_c_suite", "is_board_member", "is_ceo", "department", "linkedin_url",
-        "prior_companies", "education", "tenure_start", "enrichment_engine",
+        "prior_companies", "investments", "education", "tenure_start", "enrichment_engine",
         "source_url", "last_verified",
     ]
     _write_csv(data_dir / "executives.csv", enriched_execs, exec_fields)

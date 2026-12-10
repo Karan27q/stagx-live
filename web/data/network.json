@@ -33,6 +33,14 @@
       "source_url": "https://www.datadoghq.com/about/leadership/"
     },
     {
+      "id": "investor:iconiq",
+      "label": "ICONIQ",
+      "node_type": "Investor",
+      "subtitle": "Growth Investor (Board: Matt Jacobson)",
+      "date": null,
+      "source_url": "https://www.datadoghq.com/about/leadership/"
+    },
+    {
       "id": "acq:mortar_data",
       "label": "Mortar Data",
       "node_type": "Acquisition",
@@ -247,6 +255,11 @@
     {
       "source": "company:datadog",
       "target": "investor:index_ventures",
+      "relation": "Backed by"
+    },
+    {
+      "source": "company:datadog",
+      "target": "investor:iconiq",
       "relation": "Backed by"
     },
     {

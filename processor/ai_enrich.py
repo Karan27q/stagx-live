@@ -42,19 +42,22 @@ DEGREE_TOKENS: list[str] = [
     "BS",
     "BA",
     "Master of Science",
+    "Master's",
     "Bachelor of Science",
     "Bachelor of Arts",
+    "Bachelor of Economics",
     "Master of Business Administration",
     "Doctorate",
 ]
 
-# Known organizations that frequently appear in executive & board bios;
-# every candidate is STILL verified with `grounded(candidates, bio)` before acceptance.
+# Known corporate employers / firms (excludes educational institutions & software projects).
+# Every candidate is STILL verified against context + `grounded(candidates, bio)` before acceptance.
 KNOWN_ORGS: list[str] = [
     "Wireless Generation",
-    "News Corp",
     "IBM Research",
     "IBM",
+    "Neomeo",
+    "Orange",
     "DoubleClick",
     "Google",
     "Salesforce",
@@ -63,125 +66,117 @@ KNOWN_ORGS: list[str] = [
     "VMware",
     "EMC",
     "Palo Alto Networks",
-    "AWS",
+    "Aurora",
+    "Attentive",
+    "Twilio",
+    "Medallia",
+    "Figma",
+    "Wells Fargo",
+    "Sam's Club",
+    "Sam’s Club",
+    "McKinsey and Company",
+    "McKinsey & Company",
+    "McKinsey",
+    "TravelClick",
+    "OpenLink Financial",
+    "MSCI Inc.",
+    "MSCI",
+    "Risk Metrics Group",
+    "Pinnacor",
+    "Lehman Brothers",
+    "Goldman Sachs",
+    "JPMorgan",
+    "JP Morgan",
+    "Merrill Lynch",
+    "Providence Equity Partners",
+    "Providence Equity",
+    "Hulu",
+    "PlayStation",
+    "Morrison & Foerster LLP",
     "Amazon Web Services",
-    "Amazon",
     "Cisco",
     "MongoDB",
+    "OpenView Venture Partners",
+    "Greylock Partners",
     "BladeLogic",
     "BMC Software",
+    "BMC",
     "Loudcloud",
     "Opsware",
     "Netscape",
     "Appthority",
     "Symantec",
     "Awake Security",
+    "PolyServe",
+    "Ask Jeeves",
     "Arista Networks",
     "Caspian Networks",
     "Lucent",
     "Bell Labs",
     "Index Ventures",
-    "ICONIQ Growth",
     "ICONIQ Capital",
+    "ICONIQ Growth",
     "ICONIQ",
+    "Battery Ventures",
+    "Technology Crossover Ventures",
+    "Technology CrossoverVentures",
+    "Groupon",
+    "Samsara",
+    "ServiceNow",
+    "Morgan Stanley",
+    "Capital One",
+    "Anthropic",
+    "Faire",
+    "WhatsApp",
+    "Meta",
+    "Instagram",
+    "Facebook",
+    "Microsoft",
+    "STLabs",
     "Quest Software",
     "Datamirror",
     "Embarcadero Technologies",
-    "Samsara",
-    "ServiceNow",
-    "Capital One",
-    "Meta",
-    "Facebook",
-    "Instagram",
-    "WhatsApp",
-    "Microsoft",
-    "STLabs",
-    "Morgan Stanley",
-    "JPMorgan",
-    "J.P. Morgan",
-    "Providence Equity",
+    "Citigroup",
     "Credit Suisse",
-    "Hulu",
     "Workday",
-    "Gap Inc.",
-    "Gap",
-    "Medidata",
-    "OpenDNS",
     "Intuit",
-    "VLC media player",
-    "SourceForge",
-    "New Relic",
     "Deloitte",
     "Accenture",
-    "Ernst & Young",
-    "EY",
     "PwC",
-    "McKinsey",
-    "Goldman Sachs",
-    "Morgan Stanley",
-    "Alteryx",
-    "Splunk",
-    "Twilio",
-    "Atlassian",
-    "Snowflake",
-    "Zscaler",
-    "Okta",
-    "CrowdStrike",
-    "Broadcom",
-    "NetApp",
-    "Oracle",
     "SAP",
+    "Oracle",
     "Adobe",
-    "Twitter",
-    "LinkedIn",
-    "Stripe",
-    "Uber",
-    "Airbnb",
-    "Apple",
-    "Bain",
-    "Citrix",
-    "Red Hat",
-    "AOL",
-    "Verizon",
-    "Yahoo",
-    "Intel",
-    "HP",
-    "Hewlett-Packard",
-    "Sun Microsystems",
-    "Silicon Graphics",
-    "NeXT",
-    "eBay",
-    "PayPal",
-    "Square",
-    "Box",
-    "Dropbox",
-    "Slack",
-    "Zoom",
-    "Cloudflare",
-    "HashiCorp",
-    "Confluent",
-    "Elastic",
-    "PagerDuty",
-    "Docusign",
-    "HubSpot",
-    "Zendesk",
-    "Veeva",
-    "Anaplan",
+]
+
+# Known portfolio / backed companies that appear in investor bios
+KNOWN_INVESTMENTS: list[str] = [
+    "Anthropic",
+    "Snowflake",
+    "CrowdStrike",
     "Coupa",
-    "UiPath",
-    "Palantir",
-    "C3.ai",
-    "Dynatrace",
-    "AppDynamics",
-    "SignalFx",
-    "Lightstep",
-    "Wavefront",
-    "New York Stock Exchange",
-    "Nasdaq",
-    "USMC",
-    "U.S. Marine Corps",
-    "United States Marine Corps",
-    "Harvard Business School",
+    "Robinhood",
+    "Braze",
+    "Adyen",
+    "Procore",
+    "ServiceTitan",
+    "GitLab",
+    "Miro",
+    "Collibra",
+    "BambooHR",
+    "Sierra",
+    "Glean",
+    "NinjaOne",
+    "Pigment",
+    "Dropbox",
+    "Squarespace",
+    "Centrify",
+    "Stack Exchange",
+    "Moleskine",
+    "Koality",
+    "AttackIQ",
+    "Expel",
+    "Gatsby",
+    "Iterable",
 ]
 
 
@@ -221,10 +216,10 @@ def extract_education(bio: str) -> list[str]:
     found: list[str] = []
     seen_degrees: set[str] = set()
 
-    # Pattern 1: "<Degree> [in/of/, <Field>] from <University>"
+    # Non-greedy match within a single clause; allows middle initials like "Benjamin N. Cardozo"
     deg_alt = "|".join(re.escape(d) for d in sorted(DEGREE_TOKENS, key=len, reverse=True))
     pattern = re.compile(
-        rf"\b({deg_alt})\b(?:[\s,]+(?:(?:in|of)\s+)?[A-Za-z0-9 &,\-]+?)?\s+from\s+(?:the\s+)?([A-Z][A-Za-z0-9&\.\-\s']+?)(?=[,\.;]|\sand\b|$)",
+        rf"\b({deg_alt})\b(?:\s+(?:in|of)\s+[A-Za-z0-9 &,\-]+?|\s*,\s*CS)?\s+from\s+(?:the\s+)?((?:[A-Z]\.|[A-Za-z0-9&'\-])+(?:\s+(?:[A-Z]\.|[A-Za-z0-9&'\-]+))*?)(?=\s+and\s+(?:an?|the|has|was|is)\b|\s*[,\.;]|$)",
         flags=re.UNICODE,
     )
     for m in pattern.finditer(norm_bio):
@@ -235,21 +230,19 @@ def extract_education(bio: str) -> list[str]:
             found.append(entry)
             seen_degrees.add(deg)
 
-    # Pattern 2: "<Degree> at <University>" or standalone degree tokens not yet captured
+    # Standalone degree tokens not yet captured
     for d in sorted(DEGREE_TOKENS, key=len, reverse=True):
         if re.search(rf"\b{re.escape(d)}\b", norm_bio):
-            # Ensure we don't match BA inside MBA
             if d in seen_degrees:
                 continue
-            # Also skip short "BA" if "MBA" was already matched and BA isn't separately present
             if d == "BA" and "MBA" in seen_degrees and not re.search(r"\bBA\b", re.sub(r"\bMBA\b", "", norm_bio)):
                 continue
             found.append(d)
             seen_degrees.add(d)
 
-    # Pattern 3: University mentions without explicit degree keyword
+    # Proper-noun university mentions without an explicit degree keyword (e.g., Harvard University, Stanford)
     uni_pattern = re.compile(
-        r"\b((?:University of [A-Z][A-Za-z\s]+|[A-Z][A-Za-z]+\s+University|Ecole [A-Z][A-Za-z\s]+|MIT|Stanford|Harvard Business School|Georgia Tech|Carnegie Mellon|Princeton|Yale|Columbia|Berkeley))\b"
+        r"\b((?:University of [A-Z][A-Za-z]+(?:\s+(?:of|at|in)\s+[A-Z][A-Za-z]+)*|[A-Z][A-Za-z]+\s+University|Ecole\s+[A-Z][A-Za-z]+(?:\s+[A-Z][A-Za-z]+)*|Harvard Business School|Stanford Graduate School of Business|MIT|Stanford|Georgia Tech|Carnegie Mellon|Princeton|Yale|Columbia|UC Berkeley))\b"
     )
     for m in uni_pattern.finditer(norm_bio):
         uni = m.group(1).strip(" ,.")
@@ -259,16 +252,46 @@ def extract_education(bio: str) -> list[str]:
     return found
 
 
+def _split_sentences(bio: str) -> list[str]:
+    # Split on sentence-ending punctuation followed by whitespace OR a capital letter (handles typos like "others.Prior")
+    # while preserving initials like "N. Cardozo" and "B.S."
+    return [
+        s.strip()
+        for s in re.split(r"(?<=[a-z0-9][.!?])(?:\s+|(?=[A-Z]))", bio.strip())
+        if s.strip()
+    ]
+
+
+def _strip_non_employer_clauses(sentence: str) -> str:
+    """Remove clauses describing acquirers, conferences, investors, or portfolio investments rather than employers."""
+    s = sentence
+    # Strip conference mentions like "at many conferences, including AWS re:Invent, ..."
+    s = re.sub(r"\bat many conferences,?\s+including\b.*$", "", s, flags=re.I)
+    s = re.sub(r"\bAWS re:Invent\b", "", s, flags=re.I)
+    # Strip acquirer mentions: "acquisition by News Corp", "acquired by HP", "(now IBM)", "(now Dell)"
+    s = re.sub(r"\bacquisition by\s+[A-Z][A-Za-z0-9&\.\-\s]+?(?=[,\.;]|$)", "", s, flags=re.I)
+    s = re.sub(r"\bacquired by\s+[A-Z][A-Za-z0-9&\.\-\s]+?(?=[,\.;]|$)", "", s, flags=re.I)
+    s = re.sub(r"\(\s*now\s+[A-Z][A-Za-z0-9&\.\-\s]+\)", "", s, flags=re.I)
+    # Strip "A <Firm> portfolio company" so investors aren't tagged as employers
+    s = re.sub(r"\bA\s+[A-Z][A-Za-z0-9&\.\-\s]+?\s+portfolio company\b", "", s, flags=re.I)
+    # Strip educational phrases so schools don't bleed into employers
+    s = re.sub(r"\b(?:holds|has|earned|received)\s+(?:an?|her|his)\b.*$", "", s, flags=re.I)
+    # Strip portfolio investment / external board lists
+    s = re.sub(r"\b(?:investments in|supported investments in|boards of|board of directors of|board of)\b.*$", "", s, flags=re.I)
+    return s
+
+
 def extract_prior_companies(bio: str) -> list[str]:
     if not bio:
         return []
+
+    employer_text = " ".join(_strip_non_employer_clauses(sent) for sent in _split_sentences(bio))
     candidates: list[str] = []
     for org in KNOWN_ORGS:
-        # Match whole-word / boundary to avoid partial false hits (e.g., "EY" inside "they")
-        if re.search(rf"(?<![A-Za-z0-9]){re.escape(org)}(?![A-Za-z0-9])", bio):
+        if re.search(rf"(?<![A-Za-z0-9]){re.escape(org)}(?![A-Za-z0-9])", employer_text):
             candidates.append(org)
 
-    # Deduplicate overlapping substrings (prefer longer match like "IBM Research" over "IBM" or "ICONIQ Growth" over "ICONIQ")
+    # Deduplicate overlapping substrings (prefer longer match like "IBM Research" over "IBM")
     filtered: list[str] = []
     for c in sorted(candidates, key=len, reverse=True):
         if not any(c.lower() in longer.lower() and c.lower() != longer.lower() for longer in filtered):
@@ -278,12 +301,39 @@ def extract_prior_companies(bio: str) -> list[str]:
     return ok
 
 
+def extract_investments(bio: str) -> list[str]:
+    """Extract backed / portfolio companies explicitly stated in investment clauses."""
+    if not bio:
+        return []
+    inv_clauses = []
+    for sent in _split_sentences(bio):
+        m = re.search(r"\b(?:investments in|supported investments in)\b(.*)$", sent, flags=re.I)
+        if m:
+            inv_clauses.append(m.group(1))
+    if not inv_clauses:
+        return []
+
+    inv_text = " ".join(inv_clauses)
+    candidates = [
+        co for co in KNOWN_INVESTMENTS
+        if re.search(rf"(?<![A-Za-z0-9]){re.escape(co)}(?![A-Za-z0-9])", inv_text)
+    ]
+    ok, _ = grounded(candidates, bio)
+    return ok
+
+
 def classify_department(title: str, role_type: str, bio: str) -> str:
-    t = f"{title} {bio[:120]}".lower()
+    # Always classify from official title first so bio keywords (e.g., "spanning technology")
+    # never override roles like Chief People Officer or Chief Product Officer.
+    t = title.lower()
     if role_type == "Board":
         return "Board of Directors"
-    if "ceo" in t or "chief executive" in t or "founder" in title.lower():
+    if "ceo" in t or "chief executive" in t or "founder" in t:
         return "Executive Office"
+    if "people" in t or "human resources" in t or "hr" in t.split():
+        return "People & Culture"
+    if "product" in t or "cpo" in t:
+        return "Product"
     if "cto" in t or "technology" in t or "engineering" in t:
         return "Technology & Engineering"
     if "financial" in t or "cfo" in t or "finance" in t:
@@ -292,10 +342,6 @@ def classify_department(title: str, role_type: str, bio: str) -> str:
         return "Marketing"
     if "operating" in t or "coo" in t or "operations" in t:
         return "Operations"
-    if "product" in t or "cpo" in t:
-        return "Product"
-    if "people" in t or "human resources" in t:
-        return "People"
     if "revenue" in t or "sales" in t or "cro" in t:
         return "Sales & Revenue"
     if "security" in t or "ciso" in t:
@@ -307,7 +353,6 @@ def classify_department(title: str, role_type: str, bio: str) -> str:
 
 def extract_career_timeline(bio: str, title: str, is_board: bool, prior_companies: list[str]) -> list[dict[str, str | None]]:
     timeline: list[dict[str, str | None]] = []
-    # Current role at Datadog (or board role)
     current_company = "Datadog" if not is_board or "datadog" in title.lower() or "founder" in title.lower() else "Datadog (Board)"
     timeline.append({
         "company": current_company,
@@ -315,8 +360,7 @@ def extract_career_timeline(bio: str, title: str, is_board: bool, prior_companie
         "years": "Present",
     })
 
-    # Grounded prior company entries in reverse appearance or sentence order
-    sentences = re.split(r"(?<=[.!?])\s+", bio.strip()) if bio else []
+    sentences = _split_sentences(bio) if bio else []
     seen_co: set[str] = set()
     for co in prior_companies:
         if co.lower() in seen_co:
@@ -325,9 +369,8 @@ def extract_career_timeline(bio: str, title: str, is_board: bool, prior_companie
         role_hint = "Leadership / Engineering Role"
         for sent in sentences:
             if co.lower() in sent.lower():
-                # Try to extract short phrase around role
                 m = re.search(
-                    r"\b(CEO|CTO|CFO|COO|CISO|CMO|President|VP[^,\.]*|Vice President[^,\.]*|Director[^,\.]*|Partner|General Partner|Co-[Ff]ounder|Founder|software engineer|executive)\b",
+                    r"\b(CEO|CTO|CFO|COO|CISO|CMO|Chief HR Officer|Head of Human Resources|Head of Product|Senior Advisor|Managing Director|Venture Partner|General Partner|Partner|President|EVP|SVP|Vice President|VP[^,\.]*|Director[^,\.]*|Co-[Ff]ounder|Founder|software engineer|executive)\b",
                     sent,
                 )
                 if m:
@@ -344,7 +387,7 @@ def extract_career_timeline(bio: str, title: str, is_board: bool, prior_companie
 def make_rule_summary(name: str, title: str, bio: str) -> str:
     if not bio:
         return f"{name} serves as {title}."
-    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", bio.strip()) if s.strip()]
+    sentences = _split_sentences(bio)
     if len(sentences) <= 2:
         return " ".join(sentences)
     return " ".join(sentences[:2])
@@ -354,7 +397,8 @@ def _call_gemini(name: str, title: str, bio: str, api_key: str, model: str) -> d
     prompt = (
         "You are extracting structured executive metadata ONLY from the provided biography text.\n"
         "Rules: Use ONLY facts explicitly stated in the text. Return strict JSON only with keys: "
-        '{"summary": str, "prior_companies": [str], "education": [str], "tenure_start": int|null}.\n'
+        '{"summary": str, "prior_companies": [str], "investments": [str], "education": [str], "tenure_start": int|null}.\n'
+        "Do NOT include schools, conferences, acquirers, or portfolio investments in prior_companies.\n"
         "Use null when unknown. Never invent companies, degrees, or years.\n\n"
         f"Name: {name}\nTitle: {title}\nBio: {bio}"
     )
@@ -409,11 +453,14 @@ def enrich_executive(
                 "severity": "warning",
                 "source_url": record.get("source_url", ""),
             })
+        raw_inv = [str(c) for c in (llm_data.get("investments") or [])]
+        investments, _ = grounded(raw_inv, bio)
         education = [str(e) for e in (llm_data.get("education") or [])] or extract_education(bio)
         summary = str(llm_data.get("summary") or make_rule_summary(name, title, bio))
         tenure_start = llm_data.get("tenure_start")
     else:
         prior_companies = extract_prior_companies(bio)
+        investments = extract_investments(bio)
         education = extract_education(bio)
         summary = make_rule_summary(name, title, bio)
         tenure_start = 2010 if record.get("is_founder") else None
@@ -431,6 +478,7 @@ def enrich_executive(
         "department": department,
         "summary": summary,
         "prior_companies": prior_companies,
+        "investments": investments,
         "education": education,
         "career_timeline": career_timeline,
         "tenure_start": tenure_start,
@@ -454,7 +502,6 @@ def generate_insights(
     founders = [e for e in executives if e.get("is_founder")]
     with_li = [e for e in executives if e.get("linkedin_url")]
 
-    # Top prior companies across leadership
     co_counts: dict[str, int] = {}
     for e in executives:
         for co in e.get("prior_companies", []):

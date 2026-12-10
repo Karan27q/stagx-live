@@ -304,6 +304,7 @@ function renderExecutives() {
         <p class="exec-summary">${esc(e.summary || e.bio)}</p>
         <div class="tags-row">
           ${(e.prior_companies || []).slice(0, 3).map((c) => `<span class="tag">${esc(c)}</span>`).join("")}
+          ${(e.investments || []).slice(0, 2).map((inv) => `<span class="badge badge-cyan">Inv: ${esc(inv)}</span>`).join("")}
         </div>
         <div class="exec-footer">
           ${
@@ -345,7 +346,7 @@ function openExecModal(id) {
       <strong>Grounded Summary:</strong> ${esc(e.summary)}
     </div>
     <p class="ceo-bio">${esc(e.bio || "No official biography published.")}</p>
-    <h4 class="subhead">Prior Companies (Verified Grounding)</h4>
+    <h4 class="subhead">Prior Employers (Verified Grounding)</h4>
     <div class="tags-row" style="margin-bottom:12px;">
       ${
         (e.prior_companies || []).length
@@ -353,6 +354,14 @@ function openExecModal(id) {
           : '<span class="muted-sm">None explicitly stated in official bio.</span>'
       }
     </div>
+    ${
+      (e.investments || []).length
+        ? `<h4 class="subhead">Backed / Portfolio Investments</h4>
+           <div class="tags-row" style="margin-bottom:12px;">
+             ${e.investments.map((inv) => `<span class="badge badge-cyan">${esc(inv)}</span>`).join("")}
+           </div>`
+        : ""
+    }
     <h4 class="subhead">Education</h4>
     <div class="tags-row" style="margin-bottom:12px;">
       ${

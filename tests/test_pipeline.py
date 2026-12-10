@@ -110,3 +110,29 @@ def test_leadership_diff_detection():
     assert diff["title_changed"] == [
         {"name": "Olivier Pomel", "old_title": "CEO & CO-FOUNDER", "new_title": "CEO & Chair"}
     ]
+
+
+def test_department_and_prior_company_accuracy():
+    execs = json.loads((ROOT / "data" / "executives.json").read_text(encoding="utf-8"))
+    by_name = {e["name"]: e for e in execs}
+
+    assert by_name["David Galloreese"]["department"] == "People & Culture"
+    assert by_name["Yanbing Li"]["department"] == "Product"
+
+    assert "AWS" not in by_name["Alexis Lê-Quôc"]["prior_companies"]
+    assert "VLC media player" not in by_name["Olivier Pomel"]["prior_companies"]
+    assert "News Corp" not in by_name["Olivier Pomel"]["prior_companies"]
+    assert "Harvard Business School" not in by_name["David Obstler"]["prior_companies"]
+
+    for inv_co in ("CrowdStrike", "Snowflake", "Coupa"):
+        assert inv_co not in by_name["Matt Jacobson"]["prior_companies"]
+        assert inv_co in by_name["Matt Jacobson"]["investments"]
+
+    assert "Dropbox" not in by_name["Shardul Shah"]["prior_companies"]
+    assert "Dropbox" in by_name["Shardul Shah"]["investments"]
+
+    for e in execs:
+        bio_lower = (e.get("bio") or "").lower()
+        for inv in e.get("investments", []):
+            assert inv.lower() in bio_lower
+

@@ -16,10 +16,9 @@
     "summary": "Prior to founding Datadog, Olivier Pomel built data systems for K-12 teachers as a VP, Technology for Wireless Generation, where he grew the development team from a handful of people to close to 100 of the best engineers in New York until the company\u2019s acquisition by News Corp. Before Wireless Generation, Olivier held software engineering positions at IBM Research and several internet startups.",
     "prior_companies": [
       "Wireless Generation",
-      "VLC media player",
-      "IBM Research",
-      "News Corp"
+      "IBM Research"
     ],
+    "investments": [],
     "education": [
       "MS \u2014 Ecole Centrale Paris"
     ],
@@ -35,18 +34,8 @@
         "years": null
       },
       {
-        "company": "VLC media player",
-        "role": "Leadership / Engineering Role",
-        "years": null
-      },
-      {
         "company": "IBM Research",
         "role": "Leadership / Engineering Role",
-        "years": null
-      },
-      {
-        "company": "News Corp",
-        "role": "VP",
         "years": null
       }
     ],
@@ -55,7 +44,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 2,
@@ -75,11 +64,12 @@
     "prior_companies": [
       "Wireless Generation",
       "IBM Research",
-      "AWS"
+      "Neomeo",
+      "Orange"
     ],
+    "investments": [],
     "education": [
-      "MS \u2014 Ecole Centrale Paris",
-      "Ecole Centrale Paris and has presented sessions on cloud monitoring and server performance at many conferences"
+      "MS \u2014 Ecole Centrale Paris"
     ],
     "career_timeline": [
       {
@@ -98,8 +88,13 @@
         "years": null
       },
       {
-        "company": "AWS",
-        "role": "Leadership / Engineering Role",
+        "company": "Neomeo",
+        "role": "software engineer",
+        "years": null
+      },
+      {
+        "company": "Orange",
+        "role": "software engineer",
         "years": null
       }
     ],
@@ -108,7 +103,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 3,
@@ -124,11 +119,12 @@
     "photo_url": "https://corp.dd-static.net/img/Portraits/Adam_Blitzer.jpg?format=jpg&auto=format&fit=max&w=264",
     "bio": "Adam Blitzer has over a decade of experience in the SaaS space. He was at Salesforce for eight years, culminating in his role as Executive Vice President and General Manager of Digital (Marketing Cloud, Commerce Cloud, and Experience Cloud). Prior to his time at Salesforce, Adam co-founded Pardot, which is now owned by Salesforce and is considered one of the top B2B marketing automation platforms in the industry. He holds a BA from Duke University.",
     "linkedin_url": "https://www.linkedin.com/in/blitzer/",
-    "summary": "Adam Blitzer has over a decade of experience in the SaaS space. He was at Salesforce for eight years, culminating in his role as Executive Vice President and General Manager of Digital (Marketing Cloud, Commerce Cloud, and Experience Cloud).",
+    "summary": "Adam Blitzer has over a decade of experience in the SaaS space. He was at Salesforce for eight years, culminating in his role as Executive Vice President and General Manager of Digital (Marketing Cloud, Commerce Cloud, and Experience Cloud). Prior to his time at Salesforce, Adam co-founded Pardot, which is now owned by Salesforce and is considered one of the top B2B marketing automation platforms in the industry.",
     "prior_companies": [
       "Salesforce",
       "Pardot"
     ],
+    "investments": [],
     "education": [
       "BA \u2014 Duke University"
     ],
@@ -140,12 +136,12 @@
       },
       {
         "company": "Salesforce",
-        "role": "Vice President and General Manager of Digital (Marketing Cloud",
+        "role": "Vice President",
         "years": null
       },
       {
         "company": "Pardot",
-        "role": "Leadership / Engineering Role",
+        "role": "Vice President",
         "years": null
       }
     ],
@@ -154,7 +150,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 4,
@@ -166,17 +162,22 @@
     "is_c_suite": true,
     "is_board_member": false,
     "is_ceo": false,
-    "department": "Technology & Engineering",
+    "department": "People & Culture",
     "photo_url": "https://corp.dd-static.net/img/Portraits/david_galloreese.png?format=png&auto=format&fit=max&w=264",
     "bio": "David Galloreese has over 20 years of Human Resources experience, spanning the technology, financial services and retail industries. Prior to Datadog, David served as a Senior Advisor to McKinsey and Company and Advisor to multiple technology companies. David previously was the Chief HR Officer for Figma, Wells Fargo, Sam\u2019s Club and Head of Human Resources for Medallia. He holds a BA from UCLA and an MBA from NYU.",
     "linkedin_url": null,
     "summary": "David Galloreese has over 20 years of Human Resources experience, spanning the technology, financial services and retail industries. Prior to Datadog, David served as a Senior Advisor to McKinsey and Company and Advisor to multiple technology companies.",
     "prior_companies": [
-      "McKinsey"
+      "McKinsey and Company",
+      "Wells Fargo",
+      "Sam\u2019s Club",
+      "Medallia",
+      "Figma"
     ],
+    "investments": [],
     "education": [
-      "BA \u2014 NYU",
-      "MBA"
+      "BA \u2014 UCLA",
+      "MBA \u2014 NYU"
     ],
     "career_timeline": [
       {
@@ -185,8 +186,28 @@
         "years": "Present"
       },
       {
-        "company": "McKinsey",
-        "role": "Leadership / Engineering Role",
+        "company": "McKinsey and Company",
+        "role": "Senior Advisor",
+        "years": null
+      },
+      {
+        "company": "Wells Fargo",
+        "role": "Chief HR Officer",
+        "years": null
+      },
+      {
+        "company": "Sam\u2019s Club",
+        "role": "Chief HR Officer",
+        "years": null
+      },
+      {
+        "company": "Medallia",
+        "role": "Chief HR Officer",
+        "years": null
+      },
+      {
+        "company": "Figma",
+        "role": "Chief HR Officer",
         "years": null
       }
     ],
@@ -195,7 +216,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 5,
@@ -213,14 +234,19 @@
     "linkedin_url": "https://www.linkedin.com/in/david-obstler-15a495/",
     "summary": "David Obstler brings more than three decades of operational finance experience, with over two decades focused on technology companies. Prior to Datadog, David served as CFO of TravelClick, where he led global financial operations.",
     "prior_companies": [
-      "Harvard Business School",
+      "OpenLink Financial",
+      "Risk Metrics Group",
+      "Lehman Brothers",
       "Goldman Sachs",
+      "TravelClick",
+      "MSCI Inc.",
+      "Pinnacor",
       "JPMorgan"
     ],
+    "investments": [],
     "education": [
-      "BA \u2014 Harvard Business School",
-      "MBA",
-      "Yale University"
+      "BA \u2014 Yale University",
+      "MBA \u2014 Harvard Business School"
     ],
     "career_timeline": [
       {
@@ -229,12 +255,37 @@
         "years": "Present"
       },
       {
-        "company": "Harvard Business School",
-        "role": "Leadership / Engineering Role",
+        "company": "OpenLink Financial",
+        "role": "CFO",
+        "years": null
+      },
+      {
+        "company": "Risk Metrics Group",
+        "role": "CFO",
+        "years": null
+      },
+      {
+        "company": "Lehman Brothers",
+        "role": "CFO",
         "years": null
       },
       {
         "company": "Goldman Sachs",
+        "role": "CFO",
+        "years": null
+      },
+      {
+        "company": "TravelClick",
+        "role": "CFO",
+        "years": null
+      },
+      {
+        "company": "MSCI Inc.",
+        "role": "CFO",
+        "years": null
+      },
+      {
+        "company": "Pinnacor",
         "role": "CFO",
         "years": null
       },
@@ -249,7 +300,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 6,
@@ -267,8 +318,10 @@
     "linkedin_url": "https://www.linkedin.com/in/emilioesc",
     "summary": "With two decades of experience in Information Security and Compliance, Emilio Escobar has worked at large enterprises, medium-sized companies, and governmental organizations. Previously, Emilio served as the VP of Information Security for Hulu, where he played a pivotal role in setting up key security functions.",
     "prior_companies": [
+      "PlayStation",
       "Hulu"
     ],
+    "investments": [],
     "education": [
       "BS \u2014 University of Puerto Rico"
     ],
@@ -277,6 +330,11 @@
         "company": "Datadog",
         "role": "Chief Information Security Officer",
         "years": "Present"
+      },
+      {
+        "company": "PlayStation",
+        "role": "Leadership / Engineering Role",
+        "years": null
       },
       {
         "company": "Hulu",
@@ -289,7 +347,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 7,
@@ -306,16 +364,24 @@
     "bio": "In her role as General Counsel, Kerry Acocella oversees all legal matters at Datadog from day-to-day compliance matters to strategic transactions. Prior to Datadog, Kerry held senior legal positions in public companies across a wide range of industries. Kerry began her legal career at Morrison & Foerster LLP. She received her J.D. from the Benjamin N. Cardozo School of Law and her B.S. in Psychology from the University of Georgia.",
     "linkedin_url": "https://www.linkedin.com/in/kerry-acocella-9a12524/",
     "summary": "In her role as General Counsel, Kerry Acocella oversees all legal matters at Datadog from day-to-day compliance matters to strategic transactions. Prior to Datadog, Kerry held senior legal positions in public companies across a wide range of industries.",
-    "prior_companies": [],
+    "prior_companies": [
+      "Morrison & Foerster LLP"
+    ],
+    "investments": [],
     "education": [
-      "JD \u2014 Benjamin N",
-      "BS \u2014 University of Georgia"
+      "JD \u2014 Benjamin N. Cardozo School of Law and her BS in Psychology from the University of Georgia",
+      "BS"
     ],
     "career_timeline": [
       {
         "company": "Datadog",
         "role": "General Counsel",
         "years": "Present"
+      },
+      {
+        "company": "Morrison & Foerster LLP",
+        "role": "Leadership / Engineering Role",
+        "years": null
       }
     ],
     "tenure_start": null,
@@ -323,7 +389,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 8,
@@ -342,12 +408,13 @@
     "summary": "Sara Varni has over 15 years of experience bringing enterprise software products to market. Prior to Datadog, she served as CMO of Attentive, a leader in SMS marketing, as well as the CMO of Twilio where she bridged the developer and enterprise markets.",
     "prior_companies": [
       "Salesforce",
+      "Attentive",
       "Twilio"
     ],
+    "investments": [],
     "education": [
-      "BS \u2014 Anderson School of Management at UCLA",
-      "MBA",
-      "Bucknell University"
+      "BS \u2014 Bucknell University",
+      "MBA \u2014 Anderson School of Management at UCLA"
     ],
     "career_timeline": [
       {
@@ -361,6 +428,11 @@
         "years": null
       },
       {
+        "company": "Attentive",
+        "role": "CMO",
+        "years": null
+      },
+      {
         "company": "Twilio",
         "role": "CMO",
         "years": null
@@ -371,7 +443,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 9,
@@ -389,8 +461,10 @@
     "linkedin_url": "https://www.linkedin.com/in/sean-walters-6825154/",
     "summary": "With over two decades in enterprise software sales, Sean Walters brings deep experience to his role of Chief Revenue Officer. He joined Datadog in 2018 and was previously the Senior Vice President of Sales at the company.",
     "prior_companies": [
+      "Medallia",
       "IBM"
     ],
+    "investments": [],
     "education": [
       "Rowan University"
     ],
@@ -399,6 +473,11 @@
         "company": "Datadog",
         "role": "Chief Revenue Officer",
         "years": "Present"
+      },
+      {
+        "company": "Medallia",
+        "role": "Leadership / Engineering Role",
+        "years": null
       },
       {
         "company": "IBM",
@@ -411,7 +490,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 10,
@@ -423,20 +502,24 @@
     "is_c_suite": true,
     "is_board_member": false,
     "is_ceo": false,
-    "department": "Technology & Engineering",
+    "department": "Product",
     "photo_url": "https://corp.dd-static.net/img/Portraits/yanbing_li.png?format=png&auto=format&fit=max&w=264",
     "bio": "Dr. Yanbing Li is a global business and technology leader with extensive experience in product, engineering, large-scale P&L and global operations. Prior to joining Datadog, Li was the Senior Vice President of Engineering at Aurora. Before Aurora, she was Vice President of Product and Engineering at Google where her portfolio included Google Cloud Commerce, Cloud Operations and Service Infrastructure. Prior to Google, Li held multiple executive leadership positions at VMware, including Senior Vice President and General Manager for the Storage and Availability Business Unit. Li holds a Ph.D degree from Princeton University, a master's degree from Cornell University and a bachelor\u2019s degree from Tsinghua University. She completed the Stanford Executive Program from Stanford Graduate School of Business in 2014.",
     "linkedin_url": "https://www.linkedin.com/in/yanbingli/",
     "summary": "Dr. Yanbing Li is a global business and technology leader with extensive experience in product, engineering, large-scale P&L and global operations.",
     "prior_companies": [
       "Google",
-      "VMware"
+      "VMware",
+      "Aurora"
     ],
+    "investments": [],
     "education": [
-      "PhD \u2014 Princeton University",
+      "PhD",
+      "Princeton University",
       "Cornell University",
       "Tsinghua University",
-      "Stanford"
+      "Stanford",
+      "Stanford Graduate School of Business"
     ],
     "career_timeline": [
       {
@@ -446,12 +529,17 @@
       },
       {
         "company": "Google",
-        "role": "Vice President of Product and Engineering at Google where her portfolio included Google Cloud Commerce",
+        "role": "Vice President",
         "years": null
       },
       {
         "company": "VMware",
         "role": "executive",
+        "years": null
+      },
+      {
+        "company": "Aurora",
+        "role": "Vice President",
         "years": null
       }
     ],
@@ -460,7 +548,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 11,
@@ -478,12 +566,15 @@
     "linkedin_url": "https://www.linkedin.com/in/amvora/",
     "summary": "Ami Vora brings over 20 years of experience leading product and design teams for some of the most widely used products in the world. She is currently Head of Product at AI safety and research company Anthropic, prior to which she was Chief Product Officer at Faire, a global wholesale marketplace for independent brands and retailers.",
     "prior_companies": [
+      "Anthropic",
       "Instagram",
       "Microsoft",
-      "Facebook",
       "WhatsApp",
+      "Facebook",
+      "Faire",
       "Meta"
     ],
+    "investments": [],
     "education": [
       "BA \u2014 Harvard University"
     ],
@@ -494,8 +585,13 @@
         "years": "Present"
       },
       {
+        "company": "Anthropic",
+        "role": "Head of Product",
+        "years": null
+      },
+      {
         "company": "Instagram",
-        "role": "Vice President and Head of Product for Facebook Ads",
+        "role": "Vice President",
         "years": null
       },
       {
@@ -504,18 +600,23 @@
         "years": null
       },
       {
-        "company": "Facebook",
-        "role": "Vice President and Head of Product for Facebook Ads",
-        "years": null
-      },
-      {
         "company": "WhatsApp",
         "role": "Leadership / Engineering Role",
         "years": null
       },
       {
+        "company": "Facebook",
+        "role": "Vice President",
+        "years": null
+      },
+      {
+        "company": "Faire",
+        "role": "Head of Product",
+        "years": null
+      },
+      {
         "company": "Meta",
-        "role": "Vice President and Head of Product for Facebook Ads",
+        "role": "Vice President",
         "years": null
       }
     ],
@@ -524,7 +625,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 12,
@@ -546,12 +647,12 @@
       "ICONIQ Capital",
       "Quest Software",
       "Datamirror",
-      "STLabs",
-      "IBM"
+      "STLabs"
     ],
+    "investments": [],
     "education": [
       "MBA \u2014 Schulich School of Business",
-      "Dalhousie University"
+      "Master's \u2014 Dalhousie University"
     ],
     "career_timeline": [
       {
@@ -583,11 +684,6 @@
         "company": "STLabs",
         "role": "CEO",
         "years": null
-      },
-      {
-        "company": "IBM",
-        "role": "Leadership / Engineering Role",
-        "years": null
       }
     ],
     "tenure_start": null,
@@ -595,7 +691,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 13,
@@ -613,9 +709,13 @@
     "linkedin_url": "https://www.linkedin.com/in/dittycheria/",
     "summary": "Dev Ittycheria is the former President & CEO of MongoDB, where he led its IPO in 2017\u2014the first public offering of a database company in more than 25 years. He's currently a Board Member.",
     "prior_companies": [
+      "OpenView Venture Partners",
+      "Greylock Partners",
       "BladeLogic",
-      "MongoDB"
+      "MongoDB",
+      "BMC"
     ],
+    "investments": [],
     "education": [
       "BS",
       "Rutgers University"
@@ -627,13 +727,28 @@
         "years": "Present"
       },
       {
+        "company": "OpenView Venture Partners",
+        "role": "Managing Director",
+        "years": null
+      },
+      {
+        "company": "Greylock Partners",
+        "role": "Managing Director",
+        "years": null
+      },
+      {
         "company": "BladeLogic",
-        "role": "Director at OpenView Venture Partners",
+        "role": "Managing Director",
         "years": null
       },
       {
         "company": "MongoDB",
         "role": "President",
+        "years": null
+      },
+      {
+        "company": "BMC",
+        "role": "Managing Director",
         "years": null
       }
     ],
@@ -642,7 +757,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 14,
@@ -664,6 +779,7 @@
       "ServiceNow",
       "Samsara"
     ],
+    "investments": [],
     "education": [
       "BS \u2014 Cal Poly",
       "MBA \u2014 UC Berkeley"
@@ -676,7 +792,7 @@
       },
       {
         "company": "Morgan Stanley",
-        "role": "Vice President in Morgan Stanley's technology investment banking group",
+        "role": "Vice President",
         "years": null
       },
       {
@@ -686,7 +802,7 @@
       },
       {
         "company": "Samsara",
-        "role": "Leadership / Engineering Role",
+        "role": "EVP",
         "years": null
       }
     ],
@@ -695,7 +811,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 15,
@@ -713,8 +829,11 @@
     "linkedin_url": "https://www.linkedin.com/in/julie-richardson-0aa475/",
     "summary": "Julie Richardson spent over 25 years on Wall Street as a specialist in telecom, media, and technology. She began her career with 10 years at Merrill Lynch, then moved to JP Morgan where she headed an investment banking group.",
     "prior_companies": [
-      "Providence Equity"
+      "Providence Equity Partners",
+      "Merrill Lynch",
+      "JP Morgan"
     ],
+    "investments": [],
     "education": [],
     "career_timeline": [
       {
@@ -723,7 +842,17 @@
         "years": "Present"
       },
       {
-        "company": "Providence Equity",
+        "company": "Providence Equity Partners",
+        "role": "Leadership / Engineering Role",
+        "years": null
+      },
+      {
+        "company": "Merrill Lynch",
+        "role": "Leadership / Engineering Role",
+        "years": null
+      },
+      {
+        "company": "JP Morgan",
         "role": "Leadership / Engineering Role",
         "years": null
       }
@@ -733,7 +862,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 16,
@@ -749,12 +878,27 @@
     "photo_url": "https://corp.dd-static.net/img/Portraits/matt-jacobson.jpeg?format=jpg&auto=format&fit=max&w=264",
     "bio": "Matt Jacobson is a Partner at ICONIQ, an investment firm where he has worked since September 2013 and serves on the firm\u2019s Executive, Investment and Management committees. He currently serves on the board of directors of Datadog, GitLab, Relativity, Omni Analytics,Braintrust Data, Standard Template Labs, BambooHR, Miro, Collibra, UnifyApps, AdaptiveML. Matt also helped lead ICONIQ\u2019s investments in Anthropic, Snowflake, Sierra, Adyen, Glean, NinjaOne, Procore, ServiceTitan, Coupa, Robinhood, CrowdStrike, Braze, Pigment and others.Prior to joining ICONIQ, Matt held investing roles at Battery Ventures and Technology CrossoverVentures and operating roles at Groupon. Matt received his B.S. in Economics from The Wharton School of the University of Pennsylvania.",
     "linkedin_url": "https://www.linkedin.com/in/matthew-jacobson-4645106/",
-    "summary": "Matt Jacobson is a Partner at ICONIQ, an investment firm where he has worked since September 2013 and serves on the firm\u2019s Executive, Investment and Management committees. He currently serves on the board of directors of Datadog, GitLab, Relativity, Omni Analytics,Braintrust Data, Standard Template Labs, BambooHR, Miro, Collibra, UnifyApps, AdaptiveML.",
+    "summary": "Matt Jacobson is a Partner at ICONIQ, an investment firm where he has worked since September 2013 and serves on the firm\u2019s Executive, Investment and Management committees. He currently serves on the board of directors of Datadog, GitLab, Relativity, Omni Analytics,Braintrust Data, Standard Template Labs, BambooHR, Miro, Collibra, UnifyApps, AdaptiveML. Matt also helped lead ICONIQ\u2019s investments in Anthropic, Snowflake, Sierra, Adyen, Glean, NinjaOne, Procore, ServiceTitan, Coupa, Robinhood, CrowdStrike, Braze, Pigment and others.",
     "prior_companies": [
-      "CrowdStrike",
+      "Technology CrossoverVentures",
+      "Battery Ventures",
+      "Groupon",
+      "ICONIQ"
+    ],
+    "investments": [
+      "Anthropic",
       "Snowflake",
-      "ICONIQ",
-      "Coupa"
+      "CrowdStrike",
+      "Coupa",
+      "Robinhood",
+      "Braze",
+      "Adyen",
+      "Procore",
+      "ServiceTitan",
+      "Sierra",
+      "Glean",
+      "NinjaOne",
+      "Pigment"
     ],
     "education": [
       "BS \u2014 The Wharton School of the University of Pennsylvania"
@@ -766,23 +910,23 @@
         "years": "Present"
       },
       {
-        "company": "CrowdStrike",
+        "company": "Technology CrossoverVentures",
         "role": "Leadership / Engineering Role",
         "years": null
       },
       {
-        "company": "Snowflake",
+        "company": "Battery Ventures",
+        "role": "Leadership / Engineering Role",
+        "years": null
+      },
+      {
+        "company": "Groupon",
         "role": "Leadership / Engineering Role",
         "years": null
       },
       {
         "company": "ICONIQ",
         "role": "Partner",
-        "years": null
-      },
-      {
-        "company": "Coupa",
-        "role": "Leadership / Engineering Role",
         "years": null
       }
     ],
@@ -791,7 +935,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 17,
@@ -810,8 +954,10 @@
     "summary": "Before he co-founded Awake Security, Michael Callahan was CTO and Co-founder of PolyServe, which built mission-critical shared-data storage clustering software for Linux and Windows. A Greylock Partners portfolio company, PolyServe was acquired by HP in 2007.",
     "prior_companies": [
       "Awake Security",
-      "HP"
+      "Ask Jeeves",
+      "PolyServe"
     ],
+    "investments": [],
     "education": [
       "Harvard University",
       "Oxford University"
@@ -828,8 +974,13 @@
         "years": null
       },
       {
-        "company": "HP",
-        "role": "Leadership / Engineering Role",
+        "company": "Ask Jeeves",
+        "role": "Director of Advanced Development at Ask Jeeves",
+        "years": null
+      },
+      {
+        "company": "PolyServe",
+        "role": "CTO",
         "years": null
       }
     ],
@@ -838,7 +989,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 18,
@@ -856,8 +1007,15 @@
     "linkedin_url": "https://www.linkedin.com/in/shardul-shah-3589062/",
     "summary": "Shardul Shah joined Index Ventures in 2008, specializing in infrastructure, security, and software. Shardul is currently involved in the boards of multiple private technology companies, including AttackIQ, Inc., Brightback Inc., Castle Intelligence, Inc., Expel Inc., Gatsby, Inc.",
     "prior_companies": [
-      "Index Ventures",
-      "Dropbox"
+      "Index Ventures"
+    ],
+    "investments": [
+      "Dropbox",
+      "Squarespace",
+      "Centrify",
+      "Stack Exchange",
+      "Moleskine",
+      "Koality"
     ],
     "education": [
       "BA",
@@ -873,11 +1031,6 @@
         "company": "Index Ventures",
         "role": "Leadership / Engineering Role",
         "years": null
-      },
-      {
-        "company": "Dropbox",
-        "role": "Leadership / Engineering Role",
-        "years": null
       }
     ],
     "tenure_start": null,
@@ -885,7 +1038,7 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   },
   {
     "id": 19,
@@ -903,11 +1056,14 @@
     "linkedin_url": "https://www.linkedin.com/in/titi-cole-680ab37",
     "summary": "From 2022 to January 2025, Titi Cole served as Citigroup\u2019s CEO of Legacy Franchises and member of the Executive Management Team, overseeing the bank\u2019s consumer business in Asia, EMEA and Mexico. Titi has more than 25 years of experience in the Financial Services industry and has held senior leadership roles at several large global banks and McKinsey & Company.",
     "prior_companies": [
-      "McKinsey"
+      "McKinsey & Company",
+      "Citigroup"
     ],
+    "investments": [],
     "education": [
       "MBA \u2014 Northwestern University's Kellogg School of Management",
-      "University of Ibadan in Nigeria and a MBA from Northwestern University",
+      "Bachelor of Economics",
+      "University of Ibadan in Nigeria",
       "Queens University"
     ],
     "career_timeline": [
@@ -917,8 +1073,13 @@
         "years": "Present"
       },
       {
-        "company": "McKinsey",
+        "company": "McKinsey & Company",
         "role": "Leadership / Engineering Role",
+        "years": null
+      },
+      {
+        "company": "Citigroup",
+        "role": "CEO",
         "years": null
       }
     ],
@@ -927,6 +1088,6 @@
     "compensation_usd": null,
     "enrichment_engine": "rules",
     "source_url": "https://www.datadoghq.com/about/leadership/",
-    "last_verified": "2026-12-10T05:54:25.458521+00:00"
+    "last_verified": "2026-12-10T06:12:00.056470+00:00"
   }
 ]

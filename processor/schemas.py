@@ -28,6 +28,7 @@ class Executive(BaseModel):
     linkedin_url: str | None = None
     summary: str = ""
     prior_companies: list[str] = Field(default_factory=list)
+    investments: list[str] = Field(default_factory=list)
     education: list[str] = Field(default_factory=list)
     career_timeline: list[CareerStep] = Field(default_factory=list)
     tenure_start: int | None = None
