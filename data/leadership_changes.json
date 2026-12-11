@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-10T06:12:00.103389+00:00",
-  "is_initial_snapshot": true,
+  "checked_at": "2026-12-11T23:06:07.616737+00:00",
+  "is_initial_snapshot": false,
   "has_changes": false,
   "added": [],
   "removed": [],
   "title_changed": [],
   "total_current": 19,
-  "total_previous": 0
+  "total_previous": 19
 }

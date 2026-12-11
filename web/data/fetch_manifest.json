@@ -4,89 +4,89 @@
     "url": "https://www.datadoghq.com/robots.txt",
     "status": 200,
     "bytes": 525,
-    "latency_s": 2.17,
+    "latency_s": 0.08,
     "sha256": "31eeea994b43f6d7f90690150759601a19c7a76f19827a51b18c89c6cbb1076b",
-    "saved_as": "data/raw/robots_20261210T055332Z.txt",
-    "fetched_at": "2026-12-10T05:53:32.116447+00:00"
+    "saved_as": "data/raw/robots_20261211T230559Z.txt",
+    "fetched_at": "2026-12-11T23:05:59.092034+00:00"
   },
   {
     "source": "leadership",
     "url": "https://www.datadoghq.com/about/leadership/",
     "status": 200,
     "bytes": 253659,
-    "latency_s": 1.44,
-    "sha256": "9567624c218efe9bc75e64c9f60061d8080f196629d0913a22e2f1a2105c4252",
-    "saved_as": "data/raw/leadership_20261210T055334Z.html",
-    "fetched_at": "2026-12-10T05:53:34.360508+00:00"
+    "latency_s": 0.13,
+    "sha256": "1fc1fc71918eddcfb0171354a39fd79d8da530ef431ae917eecb48b0f3a22d0b",
+    "saved_as": "data/raw/leadership_20261211T230600Z.html",
+    "fetched_at": "2026-12-11T23:06:00.022420+00:00"
   },
   {
     "source": "offices",
     "url": "https://www.datadoghq.com/about/contact/",
     "status": 200,
     "bytes": 173761,
-    "latency_s": 4.56,
-    "sha256": "cb27f823bedfe1ea7d31d8331a06cb224d03c75d349514dbe96f101b5d8c89c9",
-    "saved_as": "data/raw/offices_20261210T055339Z.html",
-    "fetched_at": "2026-12-10T05:53:39.726052+00:00"
+    "latency_s": 0.14,
+    "sha256": "30aaec1ef280a57f0b330a75da42ccdd2f9b0aff8c0c559ea65f16dfb832088a",
+    "saved_as": "data/raw/offices_20261211T230600Z.html",
+    "fetched_at": "2026-12-11T23:06:00.959148+00:00"
   },
   {
     "source": "newsroom",
     "url": "https://www.datadoghq.com/newsroom/press-releases/",
     "status": 200,
-    "bytes": 330668,
-    "latency_s": 1.04,
-    "sha256": "60d0f714e0a0caf5e151361fdba194db686980f054519e83991092efb482843f",
-    "saved_as": "data/raw/newsroom_20261210T055341Z.html",
-    "fetched_at": "2026-12-10T05:53:41.567413+00:00"
+    "bytes": 330873,
+    "latency_s": 0.04,
+    "sha256": "466b314f74e8b17922f264f27d73621ad635cdcb8aec9a6cabf711cc445b1422",
+    "saved_as": "data/raw/newsroom_20261211T230601Z.html",
+    "fetched_at": "2026-12-11T23:06:01.798309+00:00"
   },
   {
     "source": "wikipedia_summary",
     "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Datadog",
     "status": 200,
     "bytes": 2200,
-    "latency_s": 0.92,
-    "sha256": "e16f1dce3d126d5bf99aeef44ba12b4c5acebe90bbeec1bd4083df6e2d62f0f1",
-    "saved_as": "data/raw/wikipedia_summary_20261210T055343Z.json",
-    "fetched_at": "2026-12-10T05:53:43.285936+00:00"
+    "latency_s": 0.15,
+    "sha256": "4131235180c146e905eedcdcbf9ab86d04d0b6fc7f9206137983b1b76815d6f2",
+    "saved_as": "data/raw/wikipedia_summary_20261211T230602Z.json",
+    "fetched_at": "2026-12-11T23:06:02.747112+00:00"
   },
   {
     "source": "wikipedia_wikitext",
     "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Datadog&prop=wikitext&format=json",
     "status": 200,
     "bytes": 25389,
-    "latency_s": 0.36,
+    "latency_s": 0.15,
     "sha256": "fdb500853f2d5f2ae327ff874b1d3b2512a912168f7ec77cb5622e9512036e61",
-    "saved_as": "data/raw/wikipedia_wikitext_20261210T055344Z.json",
-    "fetched_at": "2026-12-10T05:53:44.449380+00:00"
+    "saved_as": "data/raw/wikipedia_wikitext_20261211T230603Z.json",
+    "fetched_at": "2026-12-11T23:06:03.693829+00:00"
   },
   {
     "source": "wikidata",
     "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q16248637&format=json",
     "status": 200,
     "bytes": 35988,
-    "latency_s": 1.35,
+    "latency_s": 0.31,
     "sha256": "4c3aa4d4c33694b99a71f1ad96e859b22680fb03f404e446ee489d0be7554280",
-    "saved_as": "data/raw/wikidata_20261210T055346Z.json",
-    "fetched_at": "2026-12-10T05:53:46.597126+00:00"
+    "saved_as": "data/raw/wikidata_20261211T230604Z.json",
+    "fetched_at": "2026-12-11T23:06:04.803838+00:00"
   },
   {
     "source": "sec_submissions",
     "url": "https://data.sec.gov/submissions/CIK0001561550.json",
     "status": 200,
-    "bytes": 156844,
-    "latency_s": 2.11,
-    "sha256": "4aeb5e3b62b60c6918dd71c4744d706cb61411d4d7f2b2ceb8a94494624f29dd",
-    "saved_as": "data/raw/sec_submissions_20261210T055349Z.json",
-    "fetched_at": "2026-12-10T05:53:49.509374+00:00"
+    "bytes": 157172,
+    "latency_s": 0.13,
+    "sha256": "c025ad4576ae1fc9f7997545131a012002771fc06810da896ed90b76558da500",
+    "saved_as": "data/raw/sec_submissions_20261211T230605Z.json",
+    "fetched_at": "2026-12-11T23:06:05.730692+00:00"
   },
   {
     "source": "sec_companyfacts",
     "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json",
     "status": 200,
     "bytes": 1628725,
-    "latency_s": 1.43,
+    "latency_s": 0.09,
     "sha256": "fb081a2414449772b46ce0ff959acb927a0945b160f2b100b567a32b811583d9",
-    "saved_as": "data/raw/sec_companyfacts_20261210T055351Z.json",
-    "fetched_at": "2026-12-10T05:53:51.748185+00:00"
+    "saved_as": "data/raw/sec_companyfacts_20261211T230606Z.json",
+    "fetched_at": "2026-12-11T23:06:06.620912+00:00"
   }
 ]

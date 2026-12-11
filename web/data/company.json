@@ -42,7 +42,7 @@
       "value": "NASDAQ: DDOG",
       "subtext": "SIC 7372",
       "source": "SEC EDGAR Submissions",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "key": "cik",
@@ -50,7 +50,7 @@
       "value": "0001561550",
       "subtext": "Inc. NV",
       "source": "SEC EDGAR",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "key": "founded",
@@ -58,7 +58,7 @@
       "value": "2010",
       "subtext": "New York City",
       "source": "Wikipedia & Wikidata",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "key": "leadership_count",
@@ -66,7 +66,7 @@
       "value": "19",
       "subtext": "10 Execs / 11 Board",
       "source": "Official Leadership Page",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     },
     {
       "key": "offices",
@@ -74,10 +74,10 @@
       "value": "35",
       "subtext": "Worldwide locations",
       "source": "Official Contact Page",
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-11"
     }
   ],
-  "last_refreshed": "2026-12-10T06:12:00.056470+00:00",
+  "last_refreshed": "2026-12-11T23:06:07.594118+00:00",
   "enrichment_engine": "rules",
   "extra": {
     "acquisitions_count": 19,
