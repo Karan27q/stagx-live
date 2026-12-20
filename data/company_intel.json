@@ -43,7 +43,7 @@
         "value": "NASDAQ: DDOG",
         "subtext": "SIC 7372",
         "source": "SEC EDGAR Submissions",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       {
         "key": "cik",
@@ -51,7 +51,7 @@
         "value": "0001561550",
         "subtext": "Inc. NV",
         "source": "SEC EDGAR",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       {
         "key": "founded",
@@ -59,7 +59,7 @@
         "value": "2010",
         "subtext": "New York City",
         "source": "Wikipedia & Wikidata",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       {
         "key": "leadership_count",
@@ -67,7 +67,7 @@
         "value": "19",
         "subtext": "10 Execs / 11 Board",
         "source": "Official Leadership Page",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       },
       {
         "key": "offices",
@@ -75,10 +75,10 @@
         "value": "35",
         "subtext": "Worldwide locations",
         "source": "Official Contact Page",
-        "as_of": "2026-12-19"
+        "as_of": "2026-12-20"
       }
     ],
-    "last_refreshed": "2026-12-19T11:43:32.123191+00:00",
+    "last_refreshed": "2026-12-20T11:51:15.818045+00:00",
     "enrichment_engine": "rules",
     "extra": {
       "acquisitions_count": 19,
@@ -133,7 +133,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 2,
@@ -192,7 +192,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 3,
@@ -239,7 +239,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 4,
@@ -305,7 +305,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 5,
@@ -389,7 +389,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 6,
@@ -436,7 +436,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 7,
@@ -478,7 +478,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 8,
@@ -532,7 +532,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 9,
@@ -579,7 +579,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 10,
@@ -637,7 +637,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 11,
@@ -714,7 +714,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 12,
@@ -780,7 +780,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 13,
@@ -846,7 +846,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 14,
@@ -900,7 +900,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 15,
@@ -951,7 +951,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 16,
@@ -1024,7 +1024,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 17,
@@ -1078,7 +1078,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 18,
@@ -1127,7 +1127,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     },
     {
       "id": 19,
@@ -1177,7 +1177,7 @@
       "compensation_usd": null,
       "enrichment_engine": "rules",
       "source_url": "https://www.datadoghq.com/about/leadership/",
-      "last_verified": "2026-12-19T11:43:32.123191+00:00"
+      "last_verified": "2026-12-20T11:51:15.818045+00:00"
     }
   ],
   "locations": [
@@ -2502,7 +2502,7 @@
     }
   ],
   "data_quality": {
-    "last_refreshed": "2026-12-19T11:43:32.123191+00:00",
+    "last_refreshed": "2026-12-20T11:51:15.818045+00:00",
     "enrichment_engine": "rules",
     "total_executives": 19,
     "linkedin_coverage": 17,
@@ -2534,7 +2534,7 @@
     ]
   },
   "leadership_changes": {
-    "checked_at": "2026-12-19T11:43:32.154236+00:00",
+    "checked_at": "2026-12-20T11:51:15.844672+00:00",
     "is_initial_snapshot": false,
     "has_changes": false,
     "added": [],
@@ -2549,10 +2549,10 @@
       "url": "https://www.datadoghq.com/robots.txt",
       "status": 200,
       "bytes": 525,
-      "latency_s": 0.04,
+      "latency_s": 0.06,
       "sha256": "31eeea994b43f6d7f90690150759601a19c7a76f19827a51b18c89c6cbb1076b",
-      "saved_as": "data/raw/robots_20261219T114323Z.txt",
-      "fetched_at": "2026-12-19T11:43:23.724511+00:00"
+      "saved_as": "data/raw/robots_20261220T115106Z.txt",
+      "fetched_at": "2026-12-20T11:51:06.590119+00:00"
     },
     {
       "source": "leadership",
@@ -2561,78 +2561,78 @@
       "bytes": 253448,
       "latency_s": 0.13,
       "sha256": "12c9c7ee74e6ae3a3f52a20705e89990de44cbfe13fda554531cc7439e564632",
-      "saved_as": "data/raw/leadership_20261219T114324Z.html",
-      "fetched_at": "2026-12-19T11:43:24.650523+00:00"
+      "saved_as": "data/raw/leadership_20261220T115107Z.html",
+      "fetched_at": "2026-12-20T11:51:07.519404+00:00"
     },
     {
       "source": "offices",
       "url": "https://www.datadoghq.com/about/contact/",
       "status": 200,
       "bytes": 173541,
-      "latency_s": 0.15,
+      "latency_s": 0.19,
       "sha256": "b2902129a1f9cd784187fd133e88b65024aaffde642710e2138aed03b41dc22f",
-      "saved_as": "data/raw/offices_20261219T114325Z.html",
-      "fetched_at": "2026-12-19T11:43:25.598099+00:00"
+      "saved_as": "data/raw/offices_20261220T115108Z.html",
+      "fetched_at": "2026-12-20T11:51:08.514685+00:00"
     },
     {
       "source": "newsroom",
       "url": "https://www.datadoghq.com/newsroom/press-releases/",
       "status": 200,
       "bytes": 331119,
-      "latency_s": 0.1,
+      "latency_s": 0.06,
       "sha256": "62b79b0ea1492fb286fc61ef36abc0af762f87557899730c03e47f619d1e9dd2",
-      "saved_as": "data/raw/newsroom_20261219T114326Z.html",
-      "fetched_at": "2026-12-19T11:43:26.494710+00:00"
+      "saved_as": "data/raw/newsroom_20261220T115109Z.html",
+      "fetched_at": "2026-12-20T11:51:09.374863+00:00"
     },
     {
       "source": "wikipedia_summary",
       "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Datadog",
       "status": 200,
       "bytes": 2200,
-      "latency_s": 0.06,
-      "sha256": "4518dfcc30e17631391ee0147532c1d74e02d73985002eafaddf5e6fe1c5b083",
-      "saved_as": "data/raw/wikipedia_summary_20261219T114327Z.json",
-      "fetched_at": "2026-12-19T11:43:27.358408+00:00"
+      "latency_s": 0.07,
+      "sha256": "050a2fb17fc4c68ad31c4c16a86deb66411c6df49148a90975642faff92ce897",
+      "saved_as": "data/raw/wikipedia_summary_20261220T115110Z.json",
+      "fetched_at": "2026-12-20T11:51:10.247952+00:00"
     },
     {
       "source": "wikipedia_wikitext",
       "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Datadog&prop=wikitext&format=json",
       "status": 200,
       "bytes": 25389,
-      "latency_s": 0.18,
+      "latency_s": 0.17,
       "sha256": "fdb500853f2d5f2ae327ff874b1d3b2512a912168f7ec77cb5622e9512036e61",
-      "saved_as": "data/raw/wikipedia_wikitext_20261219T114328Z.json",
-      "fetched_at": "2026-12-19T11:43:28.335028+00:00"
+      "saved_as": "data/raw/wikipedia_wikitext_20261220T115111Z.json",
+      "fetched_at": "2026-12-20T11:51:11.214309+00:00"
     },
     {
       "source": "wikidata",
       "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q16248637&format=json",
       "status": 200,
       "bytes": 35988,
-      "latency_s": 0.23,
+      "latency_s": 0.26,
       "sha256": "4c3aa4d4c33694b99a71f1ad96e859b22680fb03f404e446ee489d0be7554280",
-      "saved_as": "data/raw/wikidata_20261219T114329Z.json",
-      "fetched_at": "2026-12-19T11:43:29.363939+00:00"
+      "saved_as": "data/raw/wikidata_20261220T115112Z.json",
+      "fetched_at": "2026-12-20T11:51:12.269677+00:00"
     },
     {
       "source": "sec_submissions",
       "url": "https://data.sec.gov/submissions/CIK0001561550.json",
       "status": 200,
       "bytes": 156832,
-      "latency_s": 0.1,
+      "latency_s": 0.63,
       "sha256": "8ff08374543279cbba3f558b075d5dd6c265b77fc00d387dc6800b24c2a95780",
-      "saved_as": "data/raw/sec_submissions_20261219T114330Z.json",
-      "fetched_at": "2026-12-19T11:43:30.259778+00:00"
+      "saved_as": "data/raw/sec_submissions_20261220T115113Z.json",
+      "fetched_at": "2026-12-20T11:51:13.702185+00:00"
     },
     {
       "source": "sec_companyfacts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001561550.json",
       "status": 200,
       "bytes": 1628725,
-      "latency_s": 0.04,
+      "latency_s": 0.37,
       "sha256": "fb081a2414449772b46ce0ff959acb927a0945b160f2b100b567a32b811583d9",
-      "saved_as": "data/raw/sec_companyfacts_20261219T114331Z.json",
-      "fetched_at": "2026-12-19T11:43:31.100997+00:00"
+      "saved_as": "data/raw/sec_companyfacts_20261220T115114Z.json",
+      "fetched_at": "2026-12-20T11:51:14.872099+00:00"
     }
   ]
 }
