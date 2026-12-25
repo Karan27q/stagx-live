@@ -44,7 +44,9 @@ flowchart LR
     BUILD --> WEB["web/data/*.json<br/>Static Dashboard (Netlify)"]
 ```
 
-### Daily Scheduled Refresh & Digest Flow
+> **Status Note (On Hold):** Automated 24-hour (daily) scheduled scraping in `.github/workflows/refresh-data.yml` (`cron: "0 6 * * *"`) is currently **paused / on hold**. Manual triggering via GitHub Actions `workflow_dispatch` or local execution (`python run_pipeline.py --scrape`) remains available.
+
+### Scheduled Refresh & Digest Flow (Currently On Hold)
 
 ```mermaid
 sequenceDiagram
@@ -95,7 +97,7 @@ datadog-intel/
 ├── tests/
 │   └── test_pipeline.py            # 11 pytest verification & grounding tests
 ├── .github/workflows/
-│   └── refresh-data.yml            # Daily cron (0 6 * * *) + manual workflow_dispatch
+│   └── refresh-data.yml            # Daily cron (0 6 * * *) [ON HOLD / commented out] + manual workflow_dispatch
 ├── netlify.toml                    # Sets publish = "web"
 ├── requirements.txt
 └── run_pipeline.py                 # CLI entrypoint: scrape -> parse -> enrich -> diff -> store -> export
@@ -197,8 +199,15 @@ Open `http://localhost:8000` in your browser.
 - **Netlify Production (`web/`)**:
   - Configured via `netlify.toml` (`publish = "web"`). No build step or `.env` file is required in production because Netlify serves static assets and pre-generated `web/data/*.json`.
 - **GitHub Actions (`.github/workflows/refresh-data.yml`)**:
-  - Runs daily at `06:00 UTC`.
+  - **Daily Schedule (On Hold):** The `schedule` trigger (`0 6 * * *` UTC, every 24 hours) is currently commented out and paused. Uncomment it in `.github/workflows/refresh-data.yml` to resume automated daily runs.
+  - **Manual Trigger:** `workflow_dispatch` remains active so the pipeline can still be run on demand from the GitHub Actions tab.
   - `GEMINI_API_KEY` (optional GitHub Actions Secret): enables Gemini enrichment (`enrichment_engine: "llm"`). When omitted, the pipeline runs with the deterministic rule engine (`enrichment_engine: "rules"`).
+
+---
+
+## Recent Changes
+
+- **Paused Automated 24-Hour Scraping (On Hold):** Commented out the daily `schedule` (`cron: "0 6 * * *"`) trigger in `.github/workflows/refresh-data.yml` so data is no longer scraped automatically every 24 hours. Manual runs (`workflow_dispatch` and `python run_pipeline.py --scrape`) remain available.
 
 ---
 

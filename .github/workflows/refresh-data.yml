@@ -1,8 +1,10 @@
 name: Refresh Company Intelligence
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
+  # ON HOLD: Daily 24-hour scheduled scraping is currently paused.
+  # Uncomment the schedule block below to re-enable automated daily runs.
+  # schedule:
+  #   - cron: "0 6 * * *"
   workflow_dispatch:
 
 jobs:
